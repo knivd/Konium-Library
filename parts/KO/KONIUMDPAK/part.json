@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-DPAK",
+ "maker": "Konium Designer",
+ "device": "DPAK",
+ "description": "DPAK (TO-252), 3 pins; the lands its maker recommends. Dimensions: Diodes Incorporated, package outline dimensions and suggested pad layout, TO252 (DPAK), Rev. 2022-05-10",
+ "package": {
+  "name": "DPAK",
+  "pins": 3,
+  "footprint": "DPAK",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-DPAK",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.diodes.com/assets/Package-Files/TO252-DPAK.pdf",
+  "title": "Diodes Incorporated, package outline dimensions and suggested pad layout, TO252 (DPAK), Rev. 2022-05-10",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

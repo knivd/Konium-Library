@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-JST PH 3",
+ "maker": "Konium Designer",
+ "device": "JST PH 3",
+ "description": "JST PH 3 (B3B-PH-K-S, PH-3), 3 pins; its maker's hole (0.7 to 0.8 mm), lands 0.7 mm over it or as the pitch allows; circuit 1 square. Dimensions: JST, PH connector (2.0 mm pitch), catalogue sheet ePH",
+ "package": {
+  "name": "JST PH 3",
+  "pins": 3,
+  "footprint": "JST PH 3",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-JST PH 3",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://cdn.sparkfun.com/assets/0/e/f/7/2/ePH.pdf",
+  "title": "JST, PH connector (2.0 mm pitch), catalogue sheet ePH",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-Radial 12.5 mm",
+ "maker": "Konium Designer",
+ "device": "Radial 12.5 mm",
+ "description": "Radial 12.5 mm, 2 pins, pad 1 the positive; holes 0.2 mm over the lead (IPC-2222, level B), lands 0.7 mm over the hole. Dimensions: Panasonic, Aluminium electrolytic capacitors, FR-A series (radial lead type), 28 Feb. 2020",
+ "package": {
+  "name": "Radial 12.5 mm",
+  "pins": 2,
+  "footprint": "Radial 12.5 mm",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-Radial 12.5 mm",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://sy-dep-epc-lpc.web.cern.ch/components/datasheets/epc-lpc%20(converters)/FR-A-Electrolytic-Capacitor-(PANASONIC).pdf",
+  "title": "Panasonic, Aluminium electrolytic capacitors, FR-A series (radial lead type), 28 Feb. 2020",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-DIP-16",
+ "maker": "Konium Designer",
+ "device": "DIP-16",
+ "description": "DIP-16 (PDIP-16, DIL-16), 16 pins; holes 0.2 mm over the lead (IPC-2222, level B), lands 0.7 mm over the hole. Dimensions: Renesas, Plastic dual-in-line packages, MDP0031, Rev. C, 2/07",
+ "package": {
+  "name": "DIP-16",
+  "pins": 16,
+  "footprint": "DIP-16",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-DIP-16",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "4",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "5",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "6",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "7",
+   "type": "passive"
+  },
+  {
+   "number": "8",
+   "name": "8",
+   "type": "passive"
+  },
+  {
+   "number": "9",
+   "name": "9",
+   "type": "passive"
+  },
+  {
+   "number": "10",
+   "name": "10",
+   "type": "passive"
+  },
+  {
+   "number": "11",
+   "name": "11",
+   "type": "passive"
+  },
+  {
+   "number": "12",
+   "name": "12",
+   "type": "passive"
+  },
+  {
+   "number": "13",
+   "name": "13",
+   "type": "passive"
+  },
+  {
+   "number": "14",
+   "name": "14",
+   "type": "passive"
+  },
+  {
+   "number": "15",
+   "name": "15",
+   "type": "passive"
+  },
+  {
+   "number": "16",
+   "name": "16",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.renesas.com/package-image/pdf/outdrawing/mdp0031.pdf",
+  "title": "Renesas, Plastic dual-in-line packages, MDP0031, Rev. C, 2/07",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

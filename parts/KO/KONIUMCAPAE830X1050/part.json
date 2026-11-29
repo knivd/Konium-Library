@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-CAPAE830X1050",
+ "maker": "Konium Designer",
+ "device": "Can 8x10.2 aluminium electrolytic capacitor",
+ "description": "Aluminium electrolytic capacitor, a 8 mm can on a 8.3 mm base, 10.5 mm high; pad 1 the positive; the lands its maker recommends. Dimensions: Panasonic, Surface mount aluminium electrolytic capacitors, S series (V type), 01 Sep. 2013. Lands: Panasonic",
+ "package": {
+  "name": "Can 8x10.2 aluminium electrolytic capacitor",
+  "pins": 2,
+  "footprint": "CAPAE830X1050",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-CAPAE830X1050",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.digikey.cn/htmldatasheets/production/1915223/0/0/1/s-series-v-type.html",
+  "title": "Panasonic, Surface mount aluminium electrolytic capacitors, S series (V type), 01 Sep. 2013",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

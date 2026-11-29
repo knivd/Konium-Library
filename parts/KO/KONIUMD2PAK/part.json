@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-D2PAK",
+ "maker": "Konium Designer",
+ "device": "D2PAK",
+ "description": "D2PAK (TO-263, TO-263AB), 3 pins; the lands its maker recommends. Dimensions: Diodes Incorporated, package outline dimensions and suggested pad layout, TO263AB (D2PAK), Rev. 2016-11-15",
+ "package": {
+  "name": "D2PAK",
+  "pins": 3,
+  "footprint": "D2PAK",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-D2PAK",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.diodes.com/assets/Package-Files/TO263AB%20(D2PAK).pdf",
+  "title": "Diodes Incorporated, package outline dimensions and suggested pad layout, TO263AB (D2PAK), Rev. 2016-11-15",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

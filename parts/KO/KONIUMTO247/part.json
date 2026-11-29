@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-TO-247",
+ "maker": "Konium Designer",
+ "device": "TO-247",
+ "description": "TO-247 (TO-247AD, TO-247-3), 3 pins; standing; holes 0.2 mm over the lead (IPC-2222, level B), lands 0.7 mm over the hole. Dimensions: Diodes Incorporated, package outline dimensions, TO247 Standard, Rev. 2024-02-26",
+ "package": {
+  "name": "TO-247",
+  "pins": 3,
+  "footprint": "TO-247",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-TO-247",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.diodes.com/assets/Package-Files/TO247_Standard.pdf",
+  "title": "Diodes Incorporated, package outline dimensions, TO247 Standard, Rev. 2024-02-26",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

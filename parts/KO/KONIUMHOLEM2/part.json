@@ -1,0 +1,34 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-Hole M2",
+ "maker": "Konium Designer",
+ "device": "Hole M2",
+ "description": "Hole M2 (Mounting Hole M2), 1 pin; a plated 2.4 mm hole for an M2 screw in a land of its washer's 5 mm. Dimensions: ISO 273 (clearance holes, medium series) and ISO 7089 (plain washers)",
+ "package": {
+  "name": "Hole M2",
+  "pins": 1,
+  "footprint": "Hole M2",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-Hole M2",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "",
+  "title": "ISO 273 (clearance holes, medium series) and ISO 7089 (plain washers)",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

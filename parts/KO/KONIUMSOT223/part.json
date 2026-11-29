@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-SOT-223",
+ "maker": "Konium Designer",
+ "device": "SOT-223",
+ "description": "SOT-223 (SC-73, TO-261), 4 pins; lands by IPC-7351B, nominal. Dimensions: Diodes Incorporated, package outline dimensions and suggested pad layout, SOT223, Rev. 2017-03-06",
+ "package": {
+  "name": "SOT-223",
+  "pins": 4,
+  "footprint": "SOT-223",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-SOT-223",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "4",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.diodes.com/assets/Package-Files/SOT223.pdf",
+  "title": "Diodes Incorporated, package outline dimensions and suggested pad layout, SOT223, Rev. 2017-03-06",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

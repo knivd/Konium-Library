@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-CAPMP3216X180N",
+ "maker": "Konium Designer",
+ "device": "Case A tantalum capacitor",
+ "description": "Moulded tantalum capacitor Case A (3216-18 metric), 1.8 mm high; lands by IPC-7351B, nominal. Dimensions: KEMET, Tantalum surface mount capacitors, T491 industrial grade MnO2, T2005_T491",
+ "package": {
+  "name": "Case A tantalum capacitor",
+  "pins": 2,
+  "footprint": "CAPMP3216X180N",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-CAPMP3216X180N",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://yageogroup.com/content/datasheet/asset/file/KEM_T2005_T491",
+  "title": "KEMET, Tantalum surface mount capacitors, T491 industrial grade MnO2, T2005_T491",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

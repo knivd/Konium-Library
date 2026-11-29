@@ -1,0 +1,229 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-DIP-40",
+ "maker": "Konium Designer",
+ "device": "DIP-40",
+ "description": "DIP-40 (PDIP-40, DIL-40), 40 pins; holes 0.2 mm over the lead (IPC-2222, level B), lands 0.7 mm over the hole. Dimensions: Renesas, Dual-in-line plastic package E40.6 (MS-011 AC), Issue B",
+ "package": {
+  "name": "DIP-40",
+  "pins": 40,
+  "footprint": "DIP-40",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-DIP-40",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "4",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "5",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "6",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "7",
+   "type": "passive"
+  },
+  {
+   "number": "8",
+   "name": "8",
+   "type": "passive"
+  },
+  {
+   "number": "9",
+   "name": "9",
+   "type": "passive"
+  },
+  {
+   "number": "10",
+   "name": "10",
+   "type": "passive"
+  },
+  {
+   "number": "11",
+   "name": "11",
+   "type": "passive"
+  },
+  {
+   "number": "12",
+   "name": "12",
+   "type": "passive"
+  },
+  {
+   "number": "13",
+   "name": "13",
+   "type": "passive"
+  },
+  {
+   "number": "14",
+   "name": "14",
+   "type": "passive"
+  },
+  {
+   "number": "15",
+   "name": "15",
+   "type": "passive"
+  },
+  {
+   "number": "16",
+   "name": "16",
+   "type": "passive"
+  },
+  {
+   "number": "17",
+   "name": "17",
+   "type": "passive"
+  },
+  {
+   "number": "18",
+   "name": "18",
+   "type": "passive"
+  },
+  {
+   "number": "19",
+   "name": "19",
+   "type": "passive"
+  },
+  {
+   "number": "20",
+   "name": "20",
+   "type": "passive"
+  },
+  {
+   "number": "21",
+   "name": "21",
+   "type": "passive"
+  },
+  {
+   "number": "22",
+   "name": "22",
+   "type": "passive"
+  },
+  {
+   "number": "23",
+   "name": "23",
+   "type": "passive"
+  },
+  {
+   "number": "24",
+   "name": "24",
+   "type": "passive"
+  },
+  {
+   "number": "25",
+   "name": "25",
+   "type": "passive"
+  },
+  {
+   "number": "26",
+   "name": "26",
+   "type": "passive"
+  },
+  {
+   "number": "27",
+   "name": "27",
+   "type": "passive"
+  },
+  {
+   "number": "28",
+   "name": "28",
+   "type": "passive"
+  },
+  {
+   "number": "29",
+   "name": "29",
+   "type": "passive"
+  },
+  {
+   "number": "30",
+   "name": "30",
+   "type": "passive"
+  },
+  {
+   "number": "31",
+   "name": "31",
+   "type": "passive"
+  },
+  {
+   "number": "32",
+   "name": "32",
+   "type": "passive"
+  },
+  {
+   "number": "33",
+   "name": "33",
+   "type": "passive"
+  },
+  {
+   "number": "34",
+   "name": "34",
+   "type": "passive"
+  },
+  {
+   "number": "35",
+   "name": "35",
+   "type": "passive"
+  },
+  {
+   "number": "36",
+   "name": "36",
+   "type": "passive"
+  },
+  {
+   "number": "37",
+   "name": "37",
+   "type": "passive"
+  },
+  {
+   "number": "38",
+   "name": "38",
+   "type": "passive"
+  },
+  {
+   "number": "39",
+   "name": "39",
+   "type": "passive"
+  },
+  {
+   "number": "40",
+   "name": "40",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.radiolocman.com/datasheet/data.html?di=459729&/E40.6",
+  "title": "Renesas, Dual-in-line plastic package E40.6 (MS-011 AC), Issue B",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

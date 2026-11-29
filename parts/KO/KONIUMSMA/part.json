@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-SMA",
+ "maker": "Konium Designer",
+ "device": "SMA",
+ "description": "SMA (DO-214AC), 2 pins, pad 1 the cathode; lands by IPC-7351B, nominal. Dimensions: Diodes Incorporated, package outline dimensions and suggested pad layout, SMA, Rev. 2017-03-14",
+ "package": {
+  "name": "SMA",
+  "pins": 2,
+  "footprint": "SMA",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-SMA",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.diodes.com/assets/Package-Files/SMA.pdf",
+  "title": "Diodes Incorporated, package outline dimensions and suggested pad layout, SMA, Rev. 2017-03-14",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

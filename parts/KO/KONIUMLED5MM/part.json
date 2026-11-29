@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-LED 5 mm",
+ "maker": "Konium Designer",
+ "device": "LED 5 mm",
+ "description": "LED 5 mm, 2 pins, pad 1 the cathode; holes 0.2 mm over the lead (IPC-2222, level B), lands 0.7 mm over the hole. Dimensions: Vishay, TLUR540, document 83055, Rev. 2.3, 06 Sep. 2022",
+ "package": {
+  "name": "LED 5 mm",
+  "pins": 2,
+  "footprint": "LED 5 mm",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-LED 5 mm",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.vishay.com/docs/83055/tlur540.pdf",
+  "title": "Vishay, TLUR540, document 83055, Rev. 2.3, 06 Sep. 2022",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

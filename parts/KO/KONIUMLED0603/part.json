@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-LED 0603",
+ "maker": "Konium Designer",
+ "device": "LED 0603",
+ "description": "LED 0603 (LED 1608), 2 pins; pad 1 the cathode; the lands its maker recommends. Dimensions: Vishay, VLMS1300 and its family (0603 ChipLED), document 82437, Rev. 1.4, 13 Mar. 2018",
+ "package": {
+  "name": "LED 0603",
+  "pins": 2,
+  "footprint": "LED 0603",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-LED 0603",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://cdn.sparkfun.com/assets/f/2/f/b/5/VLMO1300_datasheet.pdf",
+  "title": "Vishay, VLMS1300 and its family (0603 ChipLED), document 82437, Rev. 1.4, 13 Mar. 2018",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

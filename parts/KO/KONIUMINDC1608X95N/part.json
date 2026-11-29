@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-INDC1608X95N",
+ "maker": "Konium Designer",
+ "device": "0603 chip inductor",
+ "description": "Multilayer chip inductor 0603 (1608 metric), 0.95 mm high; lands by IPC-7351B, nominal. Dimensions: TDK, MLF series multilayer ferrite inductors for standard circuits, February 2014",
+ "package": {
+  "name": "0603 chip inductor",
+  "pins": 2,
+  "footprint": "INDC1608X95N",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-INDC1608X95N",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.farnell.com/datasheets/1829654.pdf",
+  "title": "TDK, MLF series multilayer ferrite inductors for standard circuits, February 2014",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

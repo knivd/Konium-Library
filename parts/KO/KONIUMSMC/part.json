@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-SMC",
+ "maker": "Konium Designer",
+ "device": "SMC",
+ "description": "SMC (DO-214AB), 2 pins, pad 1 the cathode; lands by IPC-7351B, nominal. Dimensions: Diodes Incorporated, package outline dimensions and suggested pad layout, SMC, Rev. 2017-03-14",
+ "package": {
+  "name": "SMC",
+  "pins": 2,
+  "footprint": "SMC",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-SMC",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.diodes.com/assets/Package-Files/SMC.pdf",
+  "title": "Diodes Incorporated, package outline dimensions and suggested pad layout, SMC, Rev. 2017-03-14",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-JST XH 6",
+ "maker": "Konium Designer",
+ "device": "JST XH 6",
+ "description": "JST XH 6 (B6B-XH-A, XH-6), 6 pins; its maker's hole (0.9 to 1.0 mm), lands 0.7 mm over it or as the pitch allows; circuit 1 square. Dimensions: JST, XH connector (2.5 mm pitch), catalogue sheet eXH",
+ "package": {
+  "name": "JST XH 6",
+  "pins": 6,
+  "footprint": "JST XH 6",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-JST XH 6",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "4",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "5",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "6",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://pcb.mit.edu/labs/lab_01_KiCAD/eXH.pdf",
+  "title": "JST, XH connector (2.5 mm pitch), catalogue sheet eXH",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-DO-41",
+ "maker": "Konium Designer",
+ "device": "DO-41",
+ "description": "DO-41 (DO-204AL), 2 pins, pad 1 the cathode; holes 0.2 mm over the lead (IPC-2222, level B), lands 0.7 mm over the hole. Dimensions: onsemi, CASE 59-10 (DO-41), Issue U, 15 Feb. 2005",
+ "package": {
+  "name": "DO-41",
+  "pins": 2,
+  "footprint": "DO-41",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-DO-41",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.onsemi.com/pub/Collateral/59-10.PDF",
+  "title": "onsemi, CASE 59-10 (DO-41), Issue U, 15 Feb. 2005",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

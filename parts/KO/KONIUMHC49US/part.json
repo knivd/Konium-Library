@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-HC-49US",
+ "maker": "Konium Designer",
+ "device": "HC-49US",
+ "description": "HC-49US (HC-49/US, HC-49S), 2 pins; holes 0.2 mm over the lead (IPC-2222, level B), lands 0.7 mm over the hole. Dimensions: ECS, HC-49US crystal",
+ "package": {
+  "name": "HC-49US",
+  "pins": 2,
+  "footprint": "HC-49US",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-HC-49US",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.mouser.com/datasheet/2/122/ecs_hc_49us-1165411.pdf",
+  "title": "ECS, HC-49US crystal",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

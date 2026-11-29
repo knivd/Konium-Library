@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-SC-75",
+ "maker": "Konium Designer",
+ "device": "SC-75",
+ "description": "SC-75 (SOT-416), 3 pins; lands by IPC-7351B, nominal. Dimensions: Nexperia, package information SOT416 (SC-75), 31 January 2025",
+ "package": {
+  "name": "SC-75",
+  "pins": 3,
+  "footprint": "SC-75",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-SC-75",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://assets.nexperia.com/documents/package-information/SOT416.pdf",
+  "title": "Nexperia, package information SOT416 (SC-75), 31 January 2025",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

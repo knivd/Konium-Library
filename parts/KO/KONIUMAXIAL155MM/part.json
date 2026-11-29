@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-Axial 15.5 mm",
+ "maker": "Konium Designer",
+ "device": "Axial 15.5 mm",
+ "description": "Axial 15.5 mm (MFR200), 2 pins; holes 0.2 mm over the lead (IPC-2222, level B), lands 0.7 mm over the hole. Dimensions: Yageo, Metal film resistors, MFR series",
+ "package": {
+  "name": "Axial 15.5 mm",
+  "pins": 2,
+  "footprint": "Axial 15.5 mm",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-Axial 15.5 mm",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.pdp8online.com/mfm/board/datasheets/Yageo_MFR.pdf",
+  "title": "Yageo, Metal film resistors, MFR series",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

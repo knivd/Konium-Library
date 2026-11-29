@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-SOD-323",
+ "maker": "Konium Designer",
+ "device": "SOD-323",
+ "description": "SOD-323 (SC-76), 2 pins, pad 1 the cathode; lands by IPC-7351B, nominal. Dimensions: Diodes Incorporated, package outline dimensions and suggested pad layout, SOD323, Rev. 2017-03-16",
+ "package": {
+  "name": "SOD-323",
+  "pins": 2,
+  "footprint": "SOD-323",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-SOD-323",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.diodes.com/assets/Package-Files/SOD323.pdf",
+  "title": "Diodes Incorporated, package outline dimensions and suggested pad layout, SOD323, Rev. 2017-03-16",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-CAPC1005X55N",
+ "maker": "Konium Designer",
+ "device": "0402 chip capacitor",
+ "description": "Ceramic chip capacitor 0402 (1005 metric), 0.55 mm high; lands by IPC-7351B, nominal. Dimensions: Samsung Electro-Mechanics, CL series multilayer ceramic chip capacitors, datasheet",
+ "package": {
+  "name": "0402 chip capacitor",
+  "pins": 2,
+  "footprint": "CAPC1005X55N",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-CAPC1005X55N",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.digikey.ca/en/htmldatasheets/production/1892602/0/0/1/cl02c330jo2annc",
+  "title": "Samsung Electro-Mechanics, CL series multilayer ceramic chip capacitors, datasheet",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

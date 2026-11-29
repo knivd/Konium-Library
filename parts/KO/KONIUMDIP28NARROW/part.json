@@ -1,0 +1,169 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-DIP-28 narrow",
+ "maker": "Konium Designer",
+ "device": "DIP-28 narrow",
+ "description": "DIP-28 narrow (SPDIP-28, DIP-28-300), 28 pins; holes 0.2 mm over the lead (IPC-2222, level B), lands 0.7 mm over the hole. Dimensions: Analog Devices, package outline N-28-1 (PDIP, narrow body, MO-095), drawing 071106-A",
+ "package": {
+  "name": "DIP-28 narrow",
+  "pins": 28,
+  "footprint": "DIP-28 narrow",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-DIP-28 narrow",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "4",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "5",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "6",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "7",
+   "type": "passive"
+  },
+  {
+   "number": "8",
+   "name": "8",
+   "type": "passive"
+  },
+  {
+   "number": "9",
+   "name": "9",
+   "type": "passive"
+  },
+  {
+   "number": "10",
+   "name": "10",
+   "type": "passive"
+  },
+  {
+   "number": "11",
+   "name": "11",
+   "type": "passive"
+  },
+  {
+   "number": "12",
+   "name": "12",
+   "type": "passive"
+  },
+  {
+   "number": "13",
+   "name": "13",
+   "type": "passive"
+  },
+  {
+   "number": "14",
+   "name": "14",
+   "type": "passive"
+  },
+  {
+   "number": "15",
+   "name": "15",
+   "type": "passive"
+  },
+  {
+   "number": "16",
+   "name": "16",
+   "type": "passive"
+  },
+  {
+   "number": "17",
+   "name": "17",
+   "type": "passive"
+  },
+  {
+   "number": "18",
+   "name": "18",
+   "type": "passive"
+  },
+  {
+   "number": "19",
+   "name": "19",
+   "type": "passive"
+  },
+  {
+   "number": "20",
+   "name": "20",
+   "type": "passive"
+  },
+  {
+   "number": "21",
+   "name": "21",
+   "type": "passive"
+  },
+  {
+   "number": "22",
+   "name": "22",
+   "type": "passive"
+  },
+  {
+   "number": "23",
+   "name": "23",
+   "type": "passive"
+  },
+  {
+   "number": "24",
+   "name": "24",
+   "type": "passive"
+  },
+  {
+   "number": "25",
+   "name": "25",
+   "type": "passive"
+  },
+  {
+   "number": "26",
+   "name": "26",
+   "type": "passive"
+  },
+  {
+   "number": "27",
+   "name": "27",
+   "type": "passive"
+  },
+  {
+   "number": "28",
+   "name": "28",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.analog.com/media/en/package-pcb-resources/package/70961940n_28_1.pdf",
+  "title": "Analog Devices, package outline N-28-1 (PDIP, narrow body, MO-095), drawing 071106-A",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

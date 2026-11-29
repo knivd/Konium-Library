@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-LED 3 mm",
+ "maker": "Konium Designer",
+ "device": "LED 3 mm",
+ "description": "LED 3 mm, 2 pins, pad 1 the cathode; holes 0.2 mm over the lead (IPC-2222, level B), lands 0.7 mm over the hole. Dimensions: Vishay, TLUR440, document 83054, Rev. 2.5, 23 Apr. 2024",
+ "package": {
+  "name": "LED 3 mm",
+  "pins": 2,
+  "footprint": "LED 3 mm",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-LED 3 mm",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.vishay.com/docs/83054/tlur440.pdf",
+  "title": "Vishay, TLUR440, document 83054, Rev. 2.5, 23 Apr. 2024",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

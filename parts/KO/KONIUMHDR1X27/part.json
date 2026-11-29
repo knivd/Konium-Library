@@ -1,0 +1,164 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-HDR1X27",
+ "maker": "Konium Designer",
+ "device": "HDR1X27",
+ "description": "HDR1X27 (Header 1x27), 27 pins; its maker's hole (1.02 mm), lands 0.7 mm over it; pin 1 square, a row of two counted across. Dimensions: Samtec, TSW series, specification F-219 (Rev 12NOV20)",
+ "package": {
+  "name": "HDR1X27",
+  "pins": 27,
+  "footprint": "HDR1X27",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-HDR1X27",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "4",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "5",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "6",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "7",
+   "type": "passive"
+  },
+  {
+   "number": "8",
+   "name": "8",
+   "type": "passive"
+  },
+  {
+   "number": "9",
+   "name": "9",
+   "type": "passive"
+  },
+  {
+   "number": "10",
+   "name": "10",
+   "type": "passive"
+  },
+  {
+   "number": "11",
+   "name": "11",
+   "type": "passive"
+  },
+  {
+   "number": "12",
+   "name": "12",
+   "type": "passive"
+  },
+  {
+   "number": "13",
+   "name": "13",
+   "type": "passive"
+  },
+  {
+   "number": "14",
+   "name": "14",
+   "type": "passive"
+  },
+  {
+   "number": "15",
+   "name": "15",
+   "type": "passive"
+  },
+  {
+   "number": "16",
+   "name": "16",
+   "type": "passive"
+  },
+  {
+   "number": "17",
+   "name": "17",
+   "type": "passive"
+  },
+  {
+   "number": "18",
+   "name": "18",
+   "type": "passive"
+  },
+  {
+   "number": "19",
+   "name": "19",
+   "type": "passive"
+  },
+  {
+   "number": "20",
+   "name": "20",
+   "type": "passive"
+  },
+  {
+   "number": "21",
+   "name": "21",
+   "type": "passive"
+  },
+  {
+   "number": "22",
+   "name": "22",
+   "type": "passive"
+  },
+  {
+   "number": "23",
+   "name": "23",
+   "type": "passive"
+  },
+  {
+   "number": "24",
+   "name": "24",
+   "type": "passive"
+  },
+  {
+   "number": "25",
+   "name": "25",
+   "type": "passive"
+  },
+  {
+   "number": "26",
+   "name": "26",
+   "type": "passive"
+  },
+  {
+   "number": "27",
+   "name": "27",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.digikey.at/htmldatasheets/production/880347/0/0/1/tsw-104-07-t-d.html",
+  "title": "Samtec, TSW series, specification F-219 (Rev 12NOV20)",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

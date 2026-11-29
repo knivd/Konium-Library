@@ -1,0 +1,529 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-LQFP-100",
+ "maker": "Konium Designer",
+ "device": "LQFP-100",
+ "description": "LQFP-100, 100 pins; lands by IPC-7351B, nominal. Dimensions: Analog Devices, package outline ST-100-1 (LQFP, MS-026 BED)",
+ "package": {
+  "name": "LQFP-100",
+  "pins": 100,
+  "footprint": "LQFP-100",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-LQFP-100",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "4",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "5",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "6",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "7",
+   "type": "passive"
+  },
+  {
+   "number": "8",
+   "name": "8",
+   "type": "passive"
+  },
+  {
+   "number": "9",
+   "name": "9",
+   "type": "passive"
+  },
+  {
+   "number": "10",
+   "name": "10",
+   "type": "passive"
+  },
+  {
+   "number": "11",
+   "name": "11",
+   "type": "passive"
+  },
+  {
+   "number": "12",
+   "name": "12",
+   "type": "passive"
+  },
+  {
+   "number": "13",
+   "name": "13",
+   "type": "passive"
+  },
+  {
+   "number": "14",
+   "name": "14",
+   "type": "passive"
+  },
+  {
+   "number": "15",
+   "name": "15",
+   "type": "passive"
+  },
+  {
+   "number": "16",
+   "name": "16",
+   "type": "passive"
+  },
+  {
+   "number": "17",
+   "name": "17",
+   "type": "passive"
+  },
+  {
+   "number": "18",
+   "name": "18",
+   "type": "passive"
+  },
+  {
+   "number": "19",
+   "name": "19",
+   "type": "passive"
+  },
+  {
+   "number": "20",
+   "name": "20",
+   "type": "passive"
+  },
+  {
+   "number": "21",
+   "name": "21",
+   "type": "passive"
+  },
+  {
+   "number": "22",
+   "name": "22",
+   "type": "passive"
+  },
+  {
+   "number": "23",
+   "name": "23",
+   "type": "passive"
+  },
+  {
+   "number": "24",
+   "name": "24",
+   "type": "passive"
+  },
+  {
+   "number": "25",
+   "name": "25",
+   "type": "passive"
+  },
+  {
+   "number": "26",
+   "name": "26",
+   "type": "passive"
+  },
+  {
+   "number": "27",
+   "name": "27",
+   "type": "passive"
+  },
+  {
+   "number": "28",
+   "name": "28",
+   "type": "passive"
+  },
+  {
+   "number": "29",
+   "name": "29",
+   "type": "passive"
+  },
+  {
+   "number": "30",
+   "name": "30",
+   "type": "passive"
+  },
+  {
+   "number": "31",
+   "name": "31",
+   "type": "passive"
+  },
+  {
+   "number": "32",
+   "name": "32",
+   "type": "passive"
+  },
+  {
+   "number": "33",
+   "name": "33",
+   "type": "passive"
+  },
+  {
+   "number": "34",
+   "name": "34",
+   "type": "passive"
+  },
+  {
+   "number": "35",
+   "name": "35",
+   "type": "passive"
+  },
+  {
+   "number": "36",
+   "name": "36",
+   "type": "passive"
+  },
+  {
+   "number": "37",
+   "name": "37",
+   "type": "passive"
+  },
+  {
+   "number": "38",
+   "name": "38",
+   "type": "passive"
+  },
+  {
+   "number": "39",
+   "name": "39",
+   "type": "passive"
+  },
+  {
+   "number": "40",
+   "name": "40",
+   "type": "passive"
+  },
+  {
+   "number": "41",
+   "name": "41",
+   "type": "passive"
+  },
+  {
+   "number": "42",
+   "name": "42",
+   "type": "passive"
+  },
+  {
+   "number": "43",
+   "name": "43",
+   "type": "passive"
+  },
+  {
+   "number": "44",
+   "name": "44",
+   "type": "passive"
+  },
+  {
+   "number": "45",
+   "name": "45",
+   "type": "passive"
+  },
+  {
+   "number": "46",
+   "name": "46",
+   "type": "passive"
+  },
+  {
+   "number": "47",
+   "name": "47",
+   "type": "passive"
+  },
+  {
+   "number": "48",
+   "name": "48",
+   "type": "passive"
+  },
+  {
+   "number": "49",
+   "name": "49",
+   "type": "passive"
+  },
+  {
+   "number": "50",
+   "name": "50",
+   "type": "passive"
+  },
+  {
+   "number": "51",
+   "name": "51",
+   "type": "passive"
+  },
+  {
+   "number": "52",
+   "name": "52",
+   "type": "passive"
+  },
+  {
+   "number": "53",
+   "name": "53",
+   "type": "passive"
+  },
+  {
+   "number": "54",
+   "name": "54",
+   "type": "passive"
+  },
+  {
+   "number": "55",
+   "name": "55",
+   "type": "passive"
+  },
+  {
+   "number": "56",
+   "name": "56",
+   "type": "passive"
+  },
+  {
+   "number": "57",
+   "name": "57",
+   "type": "passive"
+  },
+  {
+   "number": "58",
+   "name": "58",
+   "type": "passive"
+  },
+  {
+   "number": "59",
+   "name": "59",
+   "type": "passive"
+  },
+  {
+   "number": "60",
+   "name": "60",
+   "type": "passive"
+  },
+  {
+   "number": "61",
+   "name": "61",
+   "type": "passive"
+  },
+  {
+   "number": "62",
+   "name": "62",
+   "type": "passive"
+  },
+  {
+   "number": "63",
+   "name": "63",
+   "type": "passive"
+  },
+  {
+   "number": "64",
+   "name": "64",
+   "type": "passive"
+  },
+  {
+   "number": "65",
+   "name": "65",
+   "type": "passive"
+  },
+  {
+   "number": "66",
+   "name": "66",
+   "type": "passive"
+  },
+  {
+   "number": "67",
+   "name": "67",
+   "type": "passive"
+  },
+  {
+   "number": "68",
+   "name": "68",
+   "type": "passive"
+  },
+  {
+   "number": "69",
+   "name": "69",
+   "type": "passive"
+  },
+  {
+   "number": "70",
+   "name": "70",
+   "type": "passive"
+  },
+  {
+   "number": "71",
+   "name": "71",
+   "type": "passive"
+  },
+  {
+   "number": "72",
+   "name": "72",
+   "type": "passive"
+  },
+  {
+   "number": "73",
+   "name": "73",
+   "type": "passive"
+  },
+  {
+   "number": "74",
+   "name": "74",
+   "type": "passive"
+  },
+  {
+   "number": "75",
+   "name": "75",
+   "type": "passive"
+  },
+  {
+   "number": "76",
+   "name": "76",
+   "type": "passive"
+  },
+  {
+   "number": "77",
+   "name": "77",
+   "type": "passive"
+  },
+  {
+   "number": "78",
+   "name": "78",
+   "type": "passive"
+  },
+  {
+   "number": "79",
+   "name": "79",
+   "type": "passive"
+  },
+  {
+   "number": "80",
+   "name": "80",
+   "type": "passive"
+  },
+  {
+   "number": "81",
+   "name": "81",
+   "type": "passive"
+  },
+  {
+   "number": "82",
+   "name": "82",
+   "type": "passive"
+  },
+  {
+   "number": "83",
+   "name": "83",
+   "type": "passive"
+  },
+  {
+   "number": "84",
+   "name": "84",
+   "type": "passive"
+  },
+  {
+   "number": "85",
+   "name": "85",
+   "type": "passive"
+  },
+  {
+   "number": "86",
+   "name": "86",
+   "type": "passive"
+  },
+  {
+   "number": "87",
+   "name": "87",
+   "type": "passive"
+  },
+  {
+   "number": "88",
+   "name": "88",
+   "type": "passive"
+  },
+  {
+   "number": "89",
+   "name": "89",
+   "type": "passive"
+  },
+  {
+   "number": "90",
+   "name": "90",
+   "type": "passive"
+  },
+  {
+   "number": "91",
+   "name": "91",
+   "type": "passive"
+  },
+  {
+   "number": "92",
+   "name": "92",
+   "type": "passive"
+  },
+  {
+   "number": "93",
+   "name": "93",
+   "type": "passive"
+  },
+  {
+   "number": "94",
+   "name": "94",
+   "type": "passive"
+  },
+  {
+   "number": "95",
+   "name": "95",
+   "type": "passive"
+  },
+  {
+   "number": "96",
+   "name": "96",
+   "type": "passive"
+  },
+  {
+   "number": "97",
+   "name": "97",
+   "type": "passive"
+  },
+  {
+   "number": "98",
+   "name": "98",
+   "type": "passive"
+  },
+  {
+   "number": "99",
+   "name": "99",
+   "type": "passive"
+  },
+  {
+   "number": "100",
+   "name": "100",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.analog.com/media/en/package-pcb-resources/package/92490886st_100_1.pdf",
+  "title": "Analog Devices, package outline ST-100-1 (LQFP, MS-026 BED)",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

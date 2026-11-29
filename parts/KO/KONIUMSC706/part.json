@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-SC-70-6",
+ "maker": "Konium Designer",
+ "device": "SC-70-6",
+ "description": "SC-70-6 (SOT-363, SC-88), 6 pins; lands by IPC-7351B, nominal. Dimensions: Diodes Incorporated, package outline dimensions and suggested pad layout, SOT363, Rev. 2018-02-28",
+ "package": {
+  "name": "SC-70-6",
+  "pins": 6,
+  "footprint": "SC-70-6",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-SC-70-6",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "4",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "5",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "6",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.diodes.com/assets/Package-Files/SOT363.pdf",
+  "title": "Diodes Incorporated, package outline dimensions and suggested pad layout, SOT363, Rev. 2018-02-28",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

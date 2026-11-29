@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-Screw Terminal 5.08 mm 2",
+ "maker": "Konium Designer",
+ "device": "Screw Terminal 5.08 mm 2",
+ "description": "Screw Terminal 5.08 mm 2 (MKDS 1,5/2-5,08, Phoenix 1715721), 2 pins; its maker's hole (1.3 mm) for its 0.9 mm square pin, lands 0.7 mm over it. Dimensions: Phoenix Contact, MKDS 1,5/ 2-5,08, item 1715721, data sheet of 29 Nov. 2026",
+ "package": {
+  "name": "Screw Terminal 5.08 mm 2",
+  "pins": 2,
+  "footprint": "Screw Terminal 5.08 mm 2",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-Screw Terminal 5.08 mm 2",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.phoenixcontact.com/us/products/1715721/pdf",
+  "title": "Phoenix Contact, MKDS 1,5/ 2-5,08, item 1715721, data sheet of 29 Nov. 2026",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

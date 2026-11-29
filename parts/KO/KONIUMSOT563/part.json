@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-SOT-563",
+ "maker": "Konium Designer",
+ "device": "SOT-563",
+ "description": "SOT-563, 6 pins; lands by IPC-7351B, nominal. Dimensions: Diodes Incorporated, package outline dimensions and suggested pad layout, SOT563, Rev. 2021-01-06",
+ "package": {
+  "name": "SOT-563",
+  "pins": 6,
+  "footprint": "SOT-563",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-SOT-563",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "4",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "5",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "6",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.diodes.com/assets/Package-Files/SOT563.pdf",
+  "title": "Diodes Incorporated, package outline dimensions and suggested pad layout, SOT563, Rev. 2021-01-06",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

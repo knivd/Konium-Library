@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-SOD-123",
+ "maker": "Konium Designer",
+ "device": "SOD-123",
+ "description": "SOD-123, 2 pins, pad 1 the cathode; lands by IPC-7351B, nominal. Dimensions: Diodes Incorporated, package outline dimensions and suggested pad layout, SOD123, Rev. 2017-03-16",
+ "package": {
+  "name": "SOD-123",
+  "pins": 2,
+  "footprint": "SOD-123",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-SOD-123",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.diodes.com/assets/Package-Files/SOD123.pdf",
+  "title": "Diodes Incorporated, package outline dimensions and suggested pad layout, SOD123, Rev. 2017-03-16",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

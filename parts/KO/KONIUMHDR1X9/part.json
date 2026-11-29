@@ -1,0 +1,74 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-HDR1X9",
+ "maker": "Konium Designer",
+ "device": "HDR1X9",
+ "description": "HDR1X9 (Header 1x9), 9 pins; its maker's hole (1.02 mm), lands 0.7 mm over it; pin 1 square, a row of two counted across. Dimensions: Samtec, TSW series, specification F-219 (Rev 12NOV20)",
+ "package": {
+  "name": "HDR1X9",
+  "pins": 9,
+  "footprint": "HDR1X9",
+  "from": "datasheet"
+ },
+ "symbol": "KONIUM-HDR1X9",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "4",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "5",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "6",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "7",
+   "type": "passive"
+  },
+  {
+   "number": "8",
+   "name": "8",
+   "type": "passive"
+  },
+  {
+   "number": "9",
+   "name": "9",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.digikey.at/htmldatasheets/production/880347/0/0/1/tsw-104-07-t-d.html",
+  "title": "Samtec, TSW series, specification F-219 (Rev 12NOV20)",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}

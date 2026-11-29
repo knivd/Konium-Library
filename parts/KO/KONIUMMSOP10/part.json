@@ -1,0 +1,79 @@
+{
+ "format": 1,
+ "mpn": "KONIUM-MSOP-10",
+ "maker": "Konium Designer",
+ "device": "MSOP-10",
+ "description": "MSOP-10, 10 pins; lands by IPC-7351B, nominal. Dimensions: Nexperia, package information SOT552-1 (its TSSOP10 of 3 mm body), 19 March 2025",
+ "package": {
+  "name": "MSOP-10",
+  "pins": 10,
+  "footprint": "MSOP-10",
+  "from": "ipc"
+ },
+ "symbol": "KONIUM-MSOP-10",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "4",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "5",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "6",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "7",
+   "type": "passive"
+  },
+  {
+   "number": "8",
+   "name": "8",
+   "type": "passive"
+  },
+  {
+   "number": "9",
+   "name": "9",
+   "type": "passive"
+  },
+  {
+   "number": "10",
+   "name": "10",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://assets.nexperia.com/documents/package-information/SOT552-1.pdf",
+  "title": "Nexperia, package information SOT552-1 (its TSSOP10 of 3 mm body), 19 March 2025",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-11-29T17:10:00.000Z",
+  "app": "26.215",
+  "by": "Konium Designer"
+ }
+}
