@@ -1,0 +1,37 @@
+{
+ "konium": "colour-theme",
+ "name": "Paper",
+ "colours": {
+  "cursorColourPcb": "#1e1e1e",
+  "pcbBackground": "#e9e6dc",
+  "pcbBoardColour": "#fbfaf5",
+  "pcbBoardLineColour": "#5a5a52",
+  "pcbConnectionColour": "#5a5a52",
+  "pcbDimLine1": "#5a5a52",
+  "pcbDimLine2": "#5a5a52",
+  "pcbGridColour": "#b9b5a6",
+  "pcbGridColourLarge": "#9a9686",
+  "pcbHighlightColour": "#1e1e1e",
+  "pcbHoleColour": "#4a4a46",
+  "pcbViaColour": "#8c8c86",
+  "pcbWorkspaceEnd": "#e9e6dc",
+  "selectionColour": "#0a7a5a"
+ },
+ "layers": {
+  "1": "#dd7a6b",
+  "2": "#e0b050",
+  "3": "#82c7a0",
+  "4": "#b592d6",
+  "5": "#dd94bb",
+  "32": "#93b8ea",
+  "33": "#2b2b2b",
+  "34": "#6b6357",
+  "35": "#a9a9a4",
+  "36": "#bdbdb8",
+  "37": "#a98fc0",
+  "38": "#8f97c0",
+  "56": "#c23fae",
+  "57": "#8a4fae",
+  "74": "#8c8c86"
+ }
+}

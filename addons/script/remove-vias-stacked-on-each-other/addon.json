@@ -1,0 +1,15 @@
+{
+ "kind": "script",
+ "key": "remove-vias-stacked-on-each-other",
+ "name": "Remove vias stacked on each other",
+ "summary": "Where two or more vias of one net stand on the same spot, keeps the largest and removes the others. Vias of different nets are only reported.",
+ "by": "k-00000000",
+ "author": "Konium Designer",
+ "published": "2026-12-22T18:00:04.000Z",
+ "revision": 1,
+ "licence": "CC0-1.0",
+ "app": "26.248",
+ "size": 825,
+ "sha256": "dbb59bd8394cbb4f5907e3369fc2b21b34b86b4c23a0dcd33cf38b8771f84509",
+ "runsOn": "board"
+}

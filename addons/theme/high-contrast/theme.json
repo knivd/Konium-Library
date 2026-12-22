@@ -1,0 +1,28 @@
+{
+ "konium": "colour-theme",
+ "name": "High contrast",
+ "colours": {
+  "cursorColourPcb": "#ffffff",
+  "pcbBackground": "#000000",
+  "pcbBoardColour": "#000000",
+  "pcbBoardLineColour": "#ffffff",
+  "pcbConnectionColour": "#ffffff",
+  "pcbGridColour": "#6a6a6a",
+  "pcbGridColourLarge": "#9a9a9a",
+  "pcbWorkspaceEnd": "#000000",
+  "selectionColour": "#ffffff"
+ },
+ "layers": {
+  "1": "#ff4040",
+  "2": "#ffc02e",
+  "3": "#35e08a",
+  "4": "#c86bff",
+  "5": "#ff6ec7",
+  "32": "#5a9bff",
+  "33": "#ffff4d",
+  "34": "#ffb366",
+  "56": "#ff66ff",
+  "57": "#e08cff",
+  "74": "#f0f0f0"
+ }
+}

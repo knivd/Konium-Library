@@ -1,0 +1,29 @@
+{
+ "konium": "colour-theme",
+ "name": "Told apart",
+ "colours": {
+  "pcbConnectionColour": "#d9d9d9",
+  "pcbDrcDetailColour": "#f0e442",
+  "pcbDrcMarkerColour": "#f0e442",
+  "selectionColour": "#ffffff"
+ },
+ "layers": {
+  "1": "#d55e00",
+  "2": "#009e73",
+  "3": "#cc79a7",
+  "4": "#e69f00",
+  "5": "#0072b2",
+  "32": "#56b4e9",
+  "33": "#f0e442",
+  "34": "#b3a93a",
+  "35": "#a8a8a8",
+  "36": "#7d7d7d",
+  "37": "#7a5f8a",
+  "38": "#5a4a68",
+  "39": "#009e73",
+  "40": "#cc79a7",
+  "56": "#cc79a7",
+  "57": "#e69f00",
+  "74": "#d9d9d9"
+ }
+}
