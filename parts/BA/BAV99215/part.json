@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "BAV99,215",
+ "maker": "Nexperia",
+ "device": "BAV99",
+ "description": "Two switching diodes in series, 100 V, 215 mA",
+ "package": {
+  "name": "SOT23 (TO-236AB)",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "BAV99,215",
+ "pins": [
+  {
+   "number": "1",
+   "name": "A1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "K2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "K1/A2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://assets.nexperia.com/documents/data-sheet/BAV99.pdf",
+  "title": "Nexperia, BAV99, v.9, 1 July 2022",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-25T18:46:29.722Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

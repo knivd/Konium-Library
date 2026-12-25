@@ -1,0 +1,109 @@
+{
+ "format": 1,
+ "mpn": "SN74HC595DR",
+ "maker": "Texas Instruments",
+ "device": "SN74HC595",
+ "description": "Shift register, 8 bits, serial in, parallel out, three-state, supply 2 to 6 V",
+ "package": {
+  "name": "SOIC-16 (D)",
+  "pins": 16,
+  "footprint": "SOIC-16",
+  "from": "ipc"
+ },
+ "symbol": "SN74HC595DR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "QB",
+   "type": "hiz"
+  },
+  {
+   "number": "2",
+   "name": "QC",
+   "type": "hiz"
+  },
+  {
+   "number": "3",
+   "name": "QD",
+   "type": "hiz"
+  },
+  {
+   "number": "4",
+   "name": "QE",
+   "type": "hiz"
+  },
+  {
+   "number": "5",
+   "name": "QF",
+   "type": "hiz"
+  },
+  {
+   "number": "6",
+   "name": "QG",
+   "type": "hiz"
+  },
+  {
+   "number": "7",
+   "name": "QH",
+   "type": "hiz"
+  },
+  {
+   "number": "8",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "9",
+   "name": "QH'",
+   "type": "output"
+  },
+  {
+   "number": "10",
+   "name": "SRCLR",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "SRCLK",
+   "type": "input"
+  },
+  {
+   "number": "12",
+   "name": "RCLK",
+   "type": "input"
+  },
+  {
+   "number": "13",
+   "name": "OE",
+   "type": "input"
+  },
+  {
+   "number": "14",
+   "name": "SER",
+   "type": "input"
+  },
+  {
+   "number": "15",
+   "name": "QA",
+   "type": "hiz"
+  },
+  {
+   "number": "16",
+   "name": "VCC",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/sn74hc595.pdf",
+  "title": "TI, SNx4HC595, SCLS041J, October 2021",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-25T18:46:29.722Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

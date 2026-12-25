@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "mpn": "TMP102AIDRLR",
+ "maker": "Texas Instruments",
+ "device": "TMP102",
+ "description": "Temperature sensor, I2C, supply 1.4 to 3.6 V",
+ "package": {
+  "name": "SOT-563 (DRL)",
+  "pins": 6,
+  "footprint": "SOT-563",
+  "from": "ipc"
+ },
+ "symbol": "TMP102AIDRLR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "SCL",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "3",
+   "name": "ALERT",
+   "type": "oc"
+  },
+  {
+   "number": "4",
+   "name": "ADD0",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "V+",
+   "type": "power"
+  },
+  {
+   "number": "6",
+   "name": "SDA",
+   "type": "io"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/tmp102.pdf",
+  "title": "TI, TMP102, SBOS397I, June 2024",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-25T18:46:29.722Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

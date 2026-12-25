@@ -1,0 +1,54 @@
+{
+ "format": 1,
+ "mpn": "TLV75533PDBVR",
+ "maker": "Texas Instruments",
+ "device": "TLV755P",
+ "description": "Low-dropout regulator, 3.3 V, 500 mA, input 1.45 to 5.5 V",
+ "package": {
+  "name": "SOT-23-5 (DBV)",
+  "pins": 5,
+  "footprint": "SOT-25",
+  "from": "ipc"
+ },
+ "symbol": "TLV75533PDBVR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "IN",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "3",
+   "name": "EN",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "5",
+   "name": "OUT",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+  "title": "TI, TLV755P, SBVS320D, September 2024",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-25T18:46:29.722Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

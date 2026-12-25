@@ -1,0 +1,269 @@
+{
+ "format": 1,
+ "mpn": "STM32F103C8T6",
+ "maker": "STMicroelectronics",
+ "device": "STM32F103C8",
+ "description": "Microcontroller, Cortex-M3, 72 MHz, 64 KB flash, 20 KB RAM, USB, CAN",
+ "package": {
+  "name": "LQFP48",
+  "pins": 48,
+  "footprint": "LQFP-48",
+  "from": "ipc"
+ },
+ "symbol": "STM32F103C8T6",
+ "pins": [
+  {
+   "number": "1",
+   "name": "VBAT",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "PC13-TAMPER-RTC",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "PC14-OSC32_IN",
+   "type": "io"
+  },
+  {
+   "number": "4",
+   "name": "PC15-OSC32_OUT",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "PD0-OSC_IN",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "PD1-OSC_OUT",
+   "type": "output"
+  },
+  {
+   "number": "7",
+   "name": "NRST",
+   "type": "io"
+  },
+  {
+   "number": "8",
+   "name": "VSSA",
+   "type": "ground"
+  },
+  {
+   "number": "9",
+   "name": "VDDA",
+   "type": "power"
+  },
+  {
+   "number": "10",
+   "name": "PA0-WKUP",
+   "type": "io"
+  },
+  {
+   "number": "11",
+   "name": "PA1",
+   "type": "io"
+  },
+  {
+   "number": "12",
+   "name": "PA2",
+   "type": "io"
+  },
+  {
+   "number": "13",
+   "name": "PA3",
+   "type": "io"
+  },
+  {
+   "number": "14",
+   "name": "PA4",
+   "type": "io"
+  },
+  {
+   "number": "15",
+   "name": "PA5",
+   "type": "io"
+  },
+  {
+   "number": "16",
+   "name": "PA6",
+   "type": "io"
+  },
+  {
+   "number": "17",
+   "name": "PA7",
+   "type": "io"
+  },
+  {
+   "number": "18",
+   "name": "PB0",
+   "type": "io"
+  },
+  {
+   "number": "19",
+   "name": "PB1",
+   "type": "io"
+  },
+  {
+   "number": "20",
+   "name": "PB2",
+   "type": "io"
+  },
+  {
+   "number": "21",
+   "name": "PB10",
+   "type": "io"
+  },
+  {
+   "number": "22",
+   "name": "PB11",
+   "type": "io"
+  },
+  {
+   "number": "23",
+   "name": "VSS_1",
+   "type": "ground"
+  },
+  {
+   "number": "24",
+   "name": "VDD_1",
+   "type": "power"
+  },
+  {
+   "number": "25",
+   "name": "PB12",
+   "type": "io"
+  },
+  {
+   "number": "26",
+   "name": "PB13",
+   "type": "io"
+  },
+  {
+   "number": "27",
+   "name": "PB14",
+   "type": "io"
+  },
+  {
+   "number": "28",
+   "name": "PB15",
+   "type": "io"
+  },
+  {
+   "number": "29",
+   "name": "PA8",
+   "type": "io"
+  },
+  {
+   "number": "30",
+   "name": "PA9",
+   "type": "io"
+  },
+  {
+   "number": "31",
+   "name": "PA10",
+   "type": "io"
+  },
+  {
+   "number": "32",
+   "name": "PA11",
+   "type": "io"
+  },
+  {
+   "number": "33",
+   "name": "PA12",
+   "type": "io"
+  },
+  {
+   "number": "34",
+   "name": "PA13",
+   "type": "io"
+  },
+  {
+   "number": "35",
+   "name": "VSS_2",
+   "type": "ground"
+  },
+  {
+   "number": "36",
+   "name": "VDD_2",
+   "type": "power"
+  },
+  {
+   "number": "37",
+   "name": "PA14",
+   "type": "io"
+  },
+  {
+   "number": "38",
+   "name": "PA15",
+   "type": "io"
+  },
+  {
+   "number": "39",
+   "name": "PB3",
+   "type": "io"
+  },
+  {
+   "number": "40",
+   "name": "PB4",
+   "type": "io"
+  },
+  {
+   "number": "41",
+   "name": "PB5",
+   "type": "io"
+  },
+  {
+   "number": "42",
+   "name": "PB6",
+   "type": "io"
+  },
+  {
+   "number": "43",
+   "name": "PB7",
+   "type": "io"
+  },
+  {
+   "number": "44",
+   "name": "BOOT0",
+   "type": "input"
+  },
+  {
+   "number": "45",
+   "name": "PB8",
+   "type": "io"
+  },
+  {
+   "number": "46",
+   "name": "PB9",
+   "type": "io"
+  },
+  {
+   "number": "47",
+   "name": "VSS_3",
+   "type": "ground"
+  },
+  {
+   "number": "48",
+   "name": "VDD_3",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.st.com/resource/en/datasheet/stm32f103c8.pdf",
+  "title": "ST, STM32F103x8, STM32F103xB, DS5319 Rev 20, July 2025",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-25T18:46:29.722Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

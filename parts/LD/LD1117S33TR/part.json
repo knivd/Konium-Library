@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "mpn": "LD1117S33TR",
+ "maker": "STMicroelectronics",
+ "device": "LD1117S33",
+ "description": "Linear regulator, 3.3 V, 800 mA, input to 15 V",
+ "package": {
+  "name": "SOT-223",
+  "pins": 4,
+  "footprint": "SOT-223",
+  "from": "ipc"
+ },
+ "symbol": "LD1117S33TR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "2",
+   "name": "VOUT",
+   "type": "power"
+  },
+  {
+   "number": "3",
+   "name": "VIN",
+   "type": "power"
+  },
+  {
+   "number": "4",
+   "name": "VOUT",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.st.com/resource/en/datasheet/ld1117.pdf",
+  "title": "ST, LD1117, DocID2572 Rev 38, January 2025",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-25T18:46:29.722Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

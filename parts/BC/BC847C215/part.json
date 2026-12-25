@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "BC847C,215",
+ "maker": "Nexperia",
+ "device": "BC847C",
+ "description": "NPN transistor, 45 V, 100 mA, gain 420 to 800",
+ "package": {
+  "name": "SOT23 (TO-236AB)",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "BC847C,215",
+ "pins": [
+  {
+   "number": "1",
+   "name": "B",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "E",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "C",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf",
+  "title": "Nexperia, BC847x series, Rev. 13, 1 July 2022",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-25T18:46:29.722Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

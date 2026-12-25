@@ -1,0 +1,269 @@
+{
+ "format": 1,
+ "mpn": "STM32G431CBT6",
+ "maker": "STMicroelectronics",
+ "device": "STM32G431CB",
+ "description": "Microcontroller, Cortex-M4 with FPU, 170 MHz, 128 KB flash, 32 KB RAM, op-amps, comparators, CAN FD",
+ "package": {
+  "name": "LQFP48",
+  "pins": 48,
+  "footprint": "LQFP-48",
+  "from": "ipc"
+ },
+ "symbol": "STM32G431CBT6",
+ "pins": [
+  {
+   "number": "1",
+   "name": "VBAT",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "PC13",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "PC14-OSC32_IN",
+   "type": "io"
+  },
+  {
+   "number": "4",
+   "name": "PC15-OSC32_OUT",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "PF0-OSC_IN",
+   "type": "io"
+  },
+  {
+   "number": "6",
+   "name": "PF1-OSC_OUT",
+   "type": "io"
+  },
+  {
+   "number": "7",
+   "name": "PG10-NRST",
+   "type": "io"
+  },
+  {
+   "number": "8",
+   "name": "PA0",
+   "type": "io"
+  },
+  {
+   "number": "9",
+   "name": "PA1",
+   "type": "io"
+  },
+  {
+   "number": "10",
+   "name": "PA2",
+   "type": "io"
+  },
+  {
+   "number": "11",
+   "name": "PA3",
+   "type": "io"
+  },
+  {
+   "number": "12",
+   "name": "PA4",
+   "type": "io"
+  },
+  {
+   "number": "13",
+   "name": "PA5",
+   "type": "io"
+  },
+  {
+   "number": "14",
+   "name": "PA6",
+   "type": "io"
+  },
+  {
+   "number": "15",
+   "name": "PA7",
+   "type": "io"
+  },
+  {
+   "number": "16",
+   "name": "PB0",
+   "type": "io"
+  },
+  {
+   "number": "17",
+   "name": "PB1",
+   "type": "io"
+  },
+  {
+   "number": "18",
+   "name": "PB2",
+   "type": "io"
+  },
+  {
+   "number": "19",
+   "name": "VSSA",
+   "type": "ground"
+  },
+  {
+   "number": "20",
+   "name": "VREF+",
+   "type": "power"
+  },
+  {
+   "number": "21",
+   "name": "VDDA",
+   "type": "power"
+  },
+  {
+   "number": "22",
+   "name": "PB10",
+   "type": "io"
+  },
+  {
+   "number": "23",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "24",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "25",
+   "name": "PB11",
+   "type": "io"
+  },
+  {
+   "number": "26",
+   "name": "PB12",
+   "type": "io"
+  },
+  {
+   "number": "27",
+   "name": "PB13",
+   "type": "io"
+  },
+  {
+   "number": "28",
+   "name": "PB14",
+   "type": "io"
+  },
+  {
+   "number": "29",
+   "name": "PB15",
+   "type": "io"
+  },
+  {
+   "number": "30",
+   "name": "PA8",
+   "type": "io"
+  },
+  {
+   "number": "31",
+   "name": "PA9",
+   "type": "io"
+  },
+  {
+   "number": "32",
+   "name": "PA10",
+   "type": "io"
+  },
+  {
+   "number": "33",
+   "name": "PA11",
+   "type": "io"
+  },
+  {
+   "number": "34",
+   "name": "PA12",
+   "type": "io"
+  },
+  {
+   "number": "35",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "36",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "37",
+   "name": "PA13",
+   "type": "io"
+  },
+  {
+   "number": "38",
+   "name": "PA14",
+   "type": "io"
+  },
+  {
+   "number": "39",
+   "name": "PA15",
+   "type": "io"
+  },
+  {
+   "number": "40",
+   "name": "PB3",
+   "type": "io"
+  },
+  {
+   "number": "41",
+   "name": "PB4",
+   "type": "io"
+  },
+  {
+   "number": "42",
+   "name": "PB5",
+   "type": "io"
+  },
+  {
+   "number": "43",
+   "name": "PB6",
+   "type": "io"
+  },
+  {
+   "number": "44",
+   "name": "PB7",
+   "type": "io"
+  },
+  {
+   "number": "45",
+   "name": "PB8-BOOT0",
+   "type": "io"
+  },
+  {
+   "number": "46",
+   "name": "PB9",
+   "type": "io"
+  },
+  {
+   "number": "47",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "48",
+   "name": "VDD",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.st.com/resource/en/datasheet/stm32g431cb.pdf",
+  "title": "ST, STM32G431x6/x8/xB, DS12589 Rev 6, October 2021",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-25T18:46:29.722Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "format": 1,
+ "mpn": "INA219AIDCNR",
+ "maker": "Texas Instruments",
+ "device": "INA219A",
+ "description": "Current and power monitor, I2C, bus voltage 0 to 26 V, supply 3 to 5.5 V",
+ "package": {
+  "name": "SOT-23-8 (DCN)",
+  "pins": 8,
+  "footprint": "SOT-28",
+  "from": "ipc"
+ },
+ "symbol": "INA219AIDCNR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "IN+",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "IN-",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "VS",
+   "type": "power"
+  },
+  {
+   "number": "5",
+   "name": "SCL",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "SDA",
+   "type": "io"
+  },
+  {
+   "number": "7",
+   "name": "A0",
+   "type": "input"
+  },
+  {
+   "number": "8",
+   "name": "A1",
+   "type": "input"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/ina219.pdf",
+  "title": "TI, INA219, SBOS448G, December 2015",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-25T18:46:29.722Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

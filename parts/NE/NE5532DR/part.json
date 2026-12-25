@@ -1,0 +1,69 @@
+{
+ "format": 1,
+ "mpn": "NE5532DR",
+ "maker": "Texas Instruments",
+ "device": "NE5532",
+ "description": "Dual low-noise operational amplifier, supply 5 to 15 V each way",
+ "package": {
+  "name": "SOIC-8 (D)",
+  "pins": 8,
+  "footprint": "SOIC-8",
+  "from": "ipc"
+ },
+ "symbol": "NE5532DR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1OUT",
+   "type": "output"
+  },
+  {
+   "number": "2",
+   "name": "1IN-",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "1IN+",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "VCC-",
+   "type": "power"
+  },
+  {
+   "number": "5",
+   "name": "2IN+",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "2IN-",
+   "type": "input"
+  },
+  {
+   "number": "7",
+   "name": "2OUT",
+   "type": "output"
+  },
+  {
+   "number": "8",
+   "name": "VCC+",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/ne5532.pdf",
+  "title": "TI, NE5532, SLOS075K, December 2025",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-25T18:46:29.722Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}
