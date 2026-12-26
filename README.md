@@ -25,6 +25,9 @@ Common parts by their makers' numbers are here too, published by Konium Designer
 - `PJ-320A`: the maker's drawing does not name the contacts or give the distance between their two rows; the names follow from the order of the contacts, and the distance was measured on the drawing.
 - `LM2596SX-5.0/NOPB`: the pads are the maker's for the three-lead case of the same size, with five leads.
 - `NRF52840-QIAA-R`: the datasheet gives no pads; each is the size of its terminal.
+- `NUP2105LT1G`: the pins are from another maker's drawing of the same type number, whose figures agree; this maker's text names none.
+- `SM712-02HTG`: the pins follow from the conditions of the datasheet's measurements.
+- `0468001.NR`, `0468002.NR`, `0468003.NR`: the pads are by IPC-7351B for the size, not the maker's own.
 - `X322516MLB4SI`, `X322512MSB4SI`: the load capacitance is not in the datasheet that was read.
 
 ## Add-ons

@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "0468003.NR",
+ "maker": "Littelfuse",
+ "device": "468 series",
+ "description": "Fuse, slow, 3 A, 32 V, 1206",
+ "package": {
+  "name": "1206",
+  "pins": 2,
+  "footprint": "Fuse 1206",
+  "from": "ipc"
+ },
+ "symbol": "0468003.NR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.littelfuse.com/assetdocs/fuse-468-datasheet?assetguid=6b7857dc-f79c-4aae-8bcc-a9ef11ddef09",
+  "title": "Littelfuse, 468 series, 2022",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T18:44:55.992Z",
+  "app": "26.273",
+  "by": "Konium Designer"
+ }
+}

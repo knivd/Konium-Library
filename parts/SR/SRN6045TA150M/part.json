@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "SRN6045TA-150M",
+ "maker": "Bourns",
+ "device": "SRN6045TA",
+ "description": "Power inductor, 15 uH, 2.8 A, saturates at 3.8 A, 71 mOhm, 6 x 6 x 4.2 mm",
+ "package": {
+  "name": "6045",
+  "pins": 2,
+  "footprint": "SRN6045TA",
+  "from": "datasheet"
+ },
+ "symbol": "SRN6045TA-150M",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.farnell.com/datasheets/2647414.pdf",
+  "title": "Bourns, SRN6045TA series, REV. 06/24",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T18:44:55.992Z",
+  "app": "26.273",
+  "by": "Konium Designer"
+ }
+}

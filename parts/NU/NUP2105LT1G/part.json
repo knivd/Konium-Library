@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "NUP2105LT1G",
+ "maker": "onsemi",
+ "device": "NUP2105L",
+ "description": "Protection for the two lines of a CAN bus, 24 V working, clamps at 40 V",
+ "package": {
+  "name": "SOT-23 (case 318)",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "NUP2105LT1G",
+ "pins": [
+  {
+   "number": "1",
+   "name": "CANH",
+   "type": "io"
+  },
+  {
+   "number": "2",
+   "name": "CANL",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.onsemi.com/pdf/datasheet/nup2105l-d.pdf",
+  "title": "onsemi, NUP2105L/D, Rev. 13, December 2026",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T18:44:55.992Z",
+  "app": "26.273",
+  "by": "Konium Designer"
+ }
+}

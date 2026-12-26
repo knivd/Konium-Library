@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "MBRS360T3G",
+ "maker": "onsemi",
+ "device": "MBRS360",
+ "description": "Schottky diode, 60 V, 3 A",
+ "package": {
+  "name": "SMC",
+  "pins": 2,
+  "footprint": "SMC",
+  "from": "ipc"
+ },
+ "symbol": "MBRS360T3G",
+ "pins": [
+  {
+   "number": "1",
+   "name": "K",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "A",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.onsemi.com/pdf/datasheet/mbrs360t3-d.pdf",
+  "title": "onsemi, MBRS360T3/D, Rev. 17, September 2025",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T18:44:55.992Z",
+  "app": "26.273",
+  "by": "Konium Designer"
+ }
+}

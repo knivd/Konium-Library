@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "SMAJ26A",
+ "maker": "Littelfuse",
+ "device": "SMAJ26A",
+ "description": "Transient suppressor, one way, 26 V, 400 W, clamps at 42.1 V",
+ "package": {
+  "name": "DO-214AC (SMA)",
+  "pins": 2,
+  "footprint": "SMA",
+  "from": "ipc"
+ },
+ "symbol": "SMAJ26A",
+ "pins": [
+  {
+   "number": "1",
+   "name": "K",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "A",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smaj",
+  "title": "Littelfuse, SMAJ series",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T18:44:55.992Z",
+  "app": "26.273",
+  "by": "Konium Designer"
+ }
+}

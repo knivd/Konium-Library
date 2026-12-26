@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "SM712-02HTG",
+ "maker": "Littelfuse",
+ "device": "SM712",
+ "description": "Protection for the two lines of an RS-485 bus, -7 to 12 V working",
+ "package": {
+  "name": "SOT23-3",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "SM712-02HTG",
+ "pins": [
+  {
+   "number": "1",
+   "name": "A",
+   "type": "io"
+  },
+  {
+   "number": "2",
+   "name": "B",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.littelfuse.com/products/tvs-diode-arrays/general-purpose-esd-protection/sm712/sm712_02htg.aspx",
+  "title": "Littelfuse, SM712, 2019",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T18:44:55.992Z",
+  "app": "26.273",
+  "by": "Konium Designer"
+ }
+}
