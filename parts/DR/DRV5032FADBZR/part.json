@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "DRV5032FADBZR",
+ "maker": "Texas Instruments",
+ "device": "DRV5032FA",
+ "description": "Hall-effect switch, either pole, 4.8 mT at most, 20 Hz, push-pull output, supply 1.65 to 5.5 V",
+ "package": {
+  "name": "SOT-23-3 (DBZ)",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "DRV5032FADBZR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "VCC",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "OUT",
+   "type": "output"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/drv5032.pdf",
+  "title": "TI, DRV5032, SLVSDC7H, December 2024",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

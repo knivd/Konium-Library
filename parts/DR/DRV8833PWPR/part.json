@@ -1,0 +1,114 @@
+{
+ "format": 1,
+ "mpn": "DRV8833PWPR",
+ "maker": "Texas Instruments",
+ "device": "DRV8833",
+ "description": "Motor driver, two H bridges, 1.5 A each, supply 2.7 to 10.8 V",
+ "package": {
+  "name": "HTSSOP-16 (PWP)",
+  "pins": 17,
+  "footprint": "HTSSOP-16",
+  "from": "datasheet"
+ },
+ "symbol": "DRV8833PWPR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "nSLEEP",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "AOUT1",
+   "type": "output"
+  },
+  {
+   "number": "3",
+   "name": "AISEN",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "AOUT2",
+   "type": "output"
+  },
+  {
+   "number": "5",
+   "name": "BOUT2",
+   "type": "output"
+  },
+  {
+   "number": "6",
+   "name": "BISEN",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "BOUT1",
+   "type": "output"
+  },
+  {
+   "number": "8",
+   "name": "nFAULT",
+   "type": "oc"
+  },
+  {
+   "number": "9",
+   "name": "BIN1",
+   "type": "input"
+  },
+  {
+   "number": "10",
+   "name": "BIN2",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "VCP",
+   "type": "passive"
+  },
+  {
+   "number": "12",
+   "name": "VM",
+   "type": "power"
+  },
+  {
+   "number": "13",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "14",
+   "name": "VINT",
+   "type": "passive"
+  },
+  {
+   "number": "15",
+   "name": "AIN2",
+   "type": "input"
+  },
+  {
+   "number": "16",
+   "name": "AIN1",
+   "type": "input"
+  },
+  {
+   "number": "17",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/drv8833.pdf",
+  "title": "TI, DRV8833, SLVSAR1E, July 2015",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

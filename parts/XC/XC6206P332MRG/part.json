@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "XC6206P332MR-G",
+ "maker": "Torex Semiconductor",
+ "device": "XC6206P332",
+ "description": "Linear regulator, 3.3 V, 200 mA, 1 uA of its own, input to 6 V",
+ "package": {
+  "name": "SOT-23",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "XC6206P332MR-G",
+ "pins": [
+  {
+   "number": "1",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "2",
+   "name": "VOUT",
+   "type": "power"
+  },
+  {
+   "number": "3",
+   "name": "VIN",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://product.torexsemi.com/system/files/series/xc6206.pdf",
+  "title": "Torex, XC6206 series, ETR0305_004b",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

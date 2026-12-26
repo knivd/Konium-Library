@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "IRLML6402TRPBF",
+ "maker": "Infineon",
+ "device": "IRLML6402",
+ "description": "P-channel MOSFET, -20 V, -3.7 A, 65 mOhm at -4.5 V",
+ "package": {
+  "name": "Micro3 (SOT-23)",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "IRLML6402TRPBF",
+ "pins": [
+  {
+   "number": "1",
+   "name": "G",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "S",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "D",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irlml6402-datasheet-en.pdf",
+  "title": "International Rectifier (Infineon), IRLML6402PbF, 28 April 2014",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

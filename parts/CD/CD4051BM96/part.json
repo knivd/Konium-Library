@@ -1,0 +1,109 @@
+{
+ "format": 1,
+ "mpn": "CD4051BM96",
+ "maker": "Texas Instruments",
+ "device": "CD4051B",
+ "description": "Analogue multiplexer, 8 to 1, supply 3 to 20 V",
+ "package": {
+  "name": "SOIC-16 (D)",
+  "pins": 16,
+  "footprint": "SOIC-16",
+  "from": "ipc"
+ },
+ "symbol": "CD4051BM96",
+ "pins": [
+  {
+   "number": "1",
+   "name": "CH4",
+   "type": "io"
+  },
+  {
+   "number": "2",
+   "name": "CH6",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "COM",
+   "type": "io"
+  },
+  {
+   "number": "4",
+   "name": "CH7",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "CH5",
+   "type": "io"
+  },
+  {
+   "number": "6",
+   "name": "INH",
+   "type": "input"
+  },
+  {
+   "number": "7",
+   "name": "VEE",
+   "type": "power"
+  },
+  {
+   "number": "8",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "9",
+   "name": "C",
+   "type": "input"
+  },
+  {
+   "number": "10",
+   "name": "B",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "A",
+   "type": "input"
+  },
+  {
+   "number": "12",
+   "name": "CH3",
+   "type": "io"
+  },
+  {
+   "number": "13",
+   "name": "CH0",
+   "type": "io"
+  },
+  {
+   "number": "14",
+   "name": "CH1",
+   "type": "io"
+  },
+  {
+   "number": "15",
+   "name": "CH2",
+   "type": "io"
+  },
+  {
+   "number": "16",
+   "name": "VDD",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/cd4051b.pdf",
+  "title": "TI, CD405xB, SCHS047O, May 2026",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

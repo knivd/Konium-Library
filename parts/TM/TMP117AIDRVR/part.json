@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "mpn": "TMP117AIDRVR",
+ "maker": "Texas Instruments",
+ "device": "TMP117",
+ "description": "Temperature sensor, 0.1 degree from -20 to 50, I2C, supply 1.8 to 5.5 V",
+ "package": {
+  "name": "WSON-6 (DRV)",
+  "pins": 6,
+  "footprint": "WSON-6 2x2 no pad",
+  "from": "datasheet"
+ },
+ "symbol": "TMP117AIDRVR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "SCL",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "3",
+   "name": "ALERT",
+   "type": "oc"
+  },
+  {
+   "number": "4",
+   "name": "ADD0",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "V+",
+   "type": "power"
+  },
+  {
+   "number": "6",
+   "name": "SDA",
+   "type": "io"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/tmp117.pdf",
+  "title": "TI, TMP117, SNOSD82D, September 2022",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

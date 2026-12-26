@@ -1,0 +1,174 @@
+{
+ "format": 1,
+ "mpn": "DRV8825PWPR",
+ "maker": "Texas Instruments",
+ "device": "DRV8825",
+ "description": "Stepper motor driver, to 1/32 step, 2.5 A, supply 8.2 to 45 V",
+ "package": {
+  "name": "HTSSOP-28 (PWP)",
+  "pins": 29,
+  "footprint": "HTSSOP-28",
+  "from": "datasheet"
+ },
+ "symbol": "DRV8825PWPR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "CP1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "CP2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "VCP",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "VMA",
+   "type": "power"
+  },
+  {
+   "number": "5",
+   "name": "AOUT1",
+   "type": "output"
+  },
+  {
+   "number": "6",
+   "name": "ISENA",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "AOUT2",
+   "type": "output"
+  },
+  {
+   "number": "8",
+   "name": "BOUT2",
+   "type": "output"
+  },
+  {
+   "number": "9",
+   "name": "ISENB",
+   "type": "passive"
+  },
+  {
+   "number": "10",
+   "name": "BOUT1",
+   "type": "output"
+  },
+  {
+   "number": "11",
+   "name": "VMB",
+   "type": "power"
+  },
+  {
+   "number": "12",
+   "name": "AVREF",
+   "type": "input"
+  },
+  {
+   "number": "13",
+   "name": "BVREF",
+   "type": "input"
+  },
+  {
+   "number": "14",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "15",
+   "name": "V3P3OUT",
+   "type": "passive"
+  },
+  {
+   "number": "16",
+   "name": "nRESET",
+   "type": "input"
+  },
+  {
+   "number": "17",
+   "name": "nSLEEP",
+   "type": "input"
+  },
+  {
+   "number": "18",
+   "name": "nFAULT",
+   "type": "oc"
+  },
+  {
+   "number": "19",
+   "name": "DECAY",
+   "type": "input"
+  },
+  {
+   "number": "20",
+   "name": "DIR",
+   "type": "input"
+  },
+  {
+   "number": "21",
+   "name": "nENBL",
+   "type": "input"
+  },
+  {
+   "number": "22",
+   "name": "STEP",
+   "type": "input"
+  },
+  {
+   "number": "23",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "24",
+   "name": "MODE0",
+   "type": "input"
+  },
+  {
+   "number": "25",
+   "name": "MODE1",
+   "type": "input"
+  },
+  {
+   "number": "26",
+   "name": "MODE2",
+   "type": "input"
+  },
+  {
+   "number": "27",
+   "name": "nHOME",
+   "type": "oc"
+  },
+  {
+   "number": "28",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "29",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/drv8825.pdf",
+  "title": "TI, DRV8825, SLVSA73F, July 2014",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

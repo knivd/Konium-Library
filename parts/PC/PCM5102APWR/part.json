@@ -1,0 +1,129 @@
+{
+ "format": 1,
+ "mpn": "PCM5102APWR",
+ "maker": "Texas Instruments",
+ "device": "PCM5102A",
+ "description": "Audio digital-to-analogue converter, stereo, 32 bits, 384 kHz, I2S, line output",
+ "package": {
+  "name": "TSSOP-20 (PW)",
+  "pins": 20,
+  "footprint": "TSSOP-20",
+  "from": "ipc"
+ },
+ "symbol": "PCM5102APWR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "CPVDD",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "CAPP",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "CPGND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "CAPM",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "VNEG",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "OUTL",
+   "type": "output"
+  },
+  {
+   "number": "7",
+   "name": "OUTR",
+   "type": "output"
+  },
+  {
+   "number": "8",
+   "name": "AVDD",
+   "type": "power"
+  },
+  {
+   "number": "9",
+   "name": "AGND",
+   "type": "ground"
+  },
+  {
+   "number": "10",
+   "name": "DEMP",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "FLT",
+   "type": "input"
+  },
+  {
+   "number": "12",
+   "name": "SCK",
+   "type": "input"
+  },
+  {
+   "number": "13",
+   "name": "BCK",
+   "type": "input"
+  },
+  {
+   "number": "14",
+   "name": "DIN",
+   "type": "input"
+  },
+  {
+   "number": "15",
+   "name": "LRCK",
+   "type": "input"
+  },
+  {
+   "number": "16",
+   "name": "FMT",
+   "type": "input"
+  },
+  {
+   "number": "17",
+   "name": "XSMT",
+   "type": "input"
+  },
+  {
+   "number": "18",
+   "name": "LDOO",
+   "type": "passive"
+  },
+  {
+   "number": "19",
+   "name": "DGND",
+   "type": "ground"
+  },
+  {
+   "number": "20",
+   "name": "DVDD",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/pcm5102a.pdf",
+  "title": "TI, PCM510xA, SLAS859C, May 2015",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

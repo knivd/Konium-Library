@@ -1,0 +1,109 @@
+{
+ "format": 1,
+ "mpn": "SP3232EEY-L/TR",
+ "maker": "MaxLinear",
+ "device": "SP3232E",
+ "description": "RS-232 transceiver, two drivers and two receivers, supply 3 to 5.5 V",
+ "package": {
+  "name": "TSSOP-16",
+  "pins": 16,
+  "footprint": "TSSOP-16",
+  "from": "ipc"
+ },
+ "symbol": "SP3232EEY-L/TR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "C1+",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "V+",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "C1-",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "C2+",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "C2-",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "V-",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "T2OUT",
+   "type": "output"
+  },
+  {
+   "number": "8",
+   "name": "R2IN",
+   "type": "input"
+  },
+  {
+   "number": "9",
+   "name": "R2OUT",
+   "type": "output"
+  },
+  {
+   "number": "10",
+   "name": "T2IN",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "T1IN",
+   "type": "input"
+  },
+  {
+   "number": "12",
+   "name": "R1OUT",
+   "type": "output"
+  },
+  {
+   "number": "13",
+   "name": "R1IN",
+   "type": "input"
+  },
+  {
+   "number": "14",
+   "name": "T1OUT",
+   "type": "output"
+  },
+  {
+   "number": "15",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "16",
+   "name": "VCC",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.maxlinear.com/ds/sp3222e_sp3232e.pdf",
+  "title": "MaxLinear, SP3222E, SP3232E, Rev 1.0.3, 22 April 2020",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

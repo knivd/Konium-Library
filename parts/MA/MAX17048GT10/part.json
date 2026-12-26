@@ -1,0 +1,74 @@
+{
+ "format": 1,
+ "mpn": "MAX17048G+T10",
+ "maker": "Analog Devices",
+ "device": "MAX17048",
+ "description": "Fuel gauge for one lithium cell, no sense resistor, I2C",
+ "package": {
+  "name": "TDFN-8 (T822+3)",
+  "pins": 9,
+  "footprint": "TDFN-8 2x2",
+  "from": "ipc"
+ },
+ "symbol": "MAX17048G+T10",
+ "pins": [
+  {
+   "number": "1",
+   "name": "CTG",
+   "type": "ground"
+  },
+  {
+   "number": "2",
+   "name": "CELL",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "4",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "5",
+   "name": "ALRT",
+   "type": "oc"
+  },
+  {
+   "number": "6",
+   "name": "QSTRT",
+   "type": "input"
+  },
+  {
+   "number": "7",
+   "name": "SCL",
+   "type": "input"
+  },
+  {
+   "number": "8",
+   "name": "SDA",
+   "type": "io"
+  },
+  {
+   "number": "9",
+   "name": "EP",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX17048-MAX17049.pdf",
+  "title": "Maxim, MAX17048, MAX17049, 19-6171 Rev 7, November 2016",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

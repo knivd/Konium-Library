@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "mpn": "X322512MSB4SI",
+ "maker": "YXC",
+ "device": "YSX321SL",
+ "description": "Crystal, 12 MHz, 3.2 x 2.5 mm, its can on two pads",
+ "package": {
+  "name": "3225, four pads",
+  "pins": 4,
+  "footprint": "Crystal 3225",
+  "from": "datasheet"
+ },
+ "symbol": "X322512MSB4SI",
+ "pins": [
+  {
+   "number": "1",
+   "name": "X1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "3",
+   "name": "X2",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "",
+  "title": "YXC, crystal unit YSX321SL",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

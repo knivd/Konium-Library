@@ -1,0 +1,74 @@
+{
+ "format": 1,
+ "mpn": "TPS5430DDAR",
+ "maker": "Texas Instruments",
+ "device": "TPS5430",
+ "description": "Step-down converter, 3 A, 500 kHz, input 5.5 to 36 V",
+ "package": {
+  "name": "SO PowerPAD-8 (DDA)",
+  "pins": 9,
+  "footprint": "HSOIC-8",
+  "from": "datasheet"
+ },
+ "symbol": "TPS5430DDAR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "BOOT",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "3",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "4",
+   "name": "VSENSE",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "ENA",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "7",
+   "name": "VIN",
+   "type": "power"
+  },
+  {
+   "number": "8",
+   "name": "PH",
+   "type": "output"
+  },
+  {
+   "number": "9",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/tps5430.pdf",
+  "title": "TI, TPS5430, SLVS632L, April 2026",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "mpn": "LM2596SX-5.0/NOPB",
+ "maker": "Texas Instruments",
+ "device": "LM2596",
+ "description": "Step-down converter, 5 V, 3 A, 150 kHz, input to 40 V",
+ "package": {
+  "name": "TO-263-5 (KTT)",
+  "pins": 6,
+  "footprint": "TO-263-5",
+  "from": "datasheet"
+ },
+ "symbol": "LM2596SX-5.0/NOPB",
+ "pins": [
+  {
+   "number": "1",
+   "name": "VIN",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "OUTPUT",
+   "type": "output"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "FEEDBACK",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "ON/OFF",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/lm2596.pdf",
+  "title": "TI, LM2596, SNVS124G, March 2023",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

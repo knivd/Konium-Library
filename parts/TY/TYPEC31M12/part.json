@@ -1,0 +1,94 @@
+{
+ "format": 1,
+ "mpn": "TYPE-C-31-M-12",
+ "maker": "Korean Hroparts Electronics",
+ "device": "TYPE-C-31-M-12",
+ "description": "USB Type-C socket, USB 2.0, 16 contacts, on the surface with its shell through the board",
+ "package": {
+  "name": "USB-C, 16 contacts",
+  "pins": 13,
+  "footprint": "USB-C TYPE-C-31-M-12",
+  "from": "datasheet"
+ },
+ "symbol": "TYPE-C-31-M-12",
+ "pins": [
+  {
+   "number": "A1B12",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "A4B9",
+   "name": "VBUS",
+   "type": "power"
+  },
+  {
+   "number": "B8",
+   "name": "SBU2",
+   "type": "io"
+  },
+  {
+   "number": "A5",
+   "name": "CC1",
+   "type": "io"
+  },
+  {
+   "number": "B7",
+   "name": "DN2",
+   "type": "io"
+  },
+  {
+   "number": "A6",
+   "name": "DP1",
+   "type": "io"
+  },
+  {
+   "number": "A7",
+   "name": "DN1",
+   "type": "io"
+  },
+  {
+   "number": "B6",
+   "name": "DP2",
+   "type": "io"
+  },
+  {
+   "number": "A8",
+   "name": "SBU1",
+   "type": "io"
+  },
+  {
+   "number": "B5",
+   "name": "CC2",
+   "type": "io"
+  },
+  {
+   "number": "B4A9",
+   "name": "VBUS",
+   "type": "power"
+  },
+  {
+   "number": "B1A12",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "SH",
+   "name": "SHELL",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "",
+  "title": "Korean Hroparts Electronics, TYPE-C-31-M-12, drawing of 8 December 2020",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

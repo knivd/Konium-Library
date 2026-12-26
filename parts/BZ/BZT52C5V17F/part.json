@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "BZT52C5V1-7-F",
+ "maker": "Diodes Incorporated",
+ "device": "BZT52C5V1",
+ "description": "Zener diode, 5.1 V, 6 %, 500 mW",
+ "package": {
+  "name": "SOD123",
+  "pins": 2,
+  "footprint": "SOD-123",
+  "from": "ipc"
+ },
+ "symbol": "BZT52C5V1-7-F",
+ "pins": [
+  {
+   "number": "1",
+   "name": "K",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "A",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.diodes.com/assets/Datasheets/ds18004.pdf",
+  "title": "Diodes Incorporated, BZT52C2V0 to BZT52C51, DS18004 Rev. 38 - 2, October 2017",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "mpn": "ABM8-272-T3",
+ "maker": "Abracon",
+ "device": "ABM8-272",
+ "description": "Crystal, 12 MHz, 3.2 x 2.5 mm, its can on two pads",
+ "package": {
+  "name": "3225, four pads",
+  "pins": 4,
+  "footprint": "Crystal 3225 ABM8",
+  "from": "datasheet"
+ },
+ "symbol": "ABM8-272-T3",
+ "pins": [
+  {
+   "number": "1",
+   "name": "X1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "3",
+   "name": "X2",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://abracon.com/Resonators/abm8.pdf",
+  "title": "Abracon, ABM8, revised 07-29-20",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

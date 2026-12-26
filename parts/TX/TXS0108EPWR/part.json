@@ -1,0 +1,129 @@
+{
+ "format": 1,
+ "mpn": "TXS0108EPWR",
+ "maker": "Texas Instruments",
+ "device": "TXS0108E",
+ "description": "Eight-bit level translator that finds the direction itself, 1.4 to 3.6 V and 1.65 to 5.5 V",
+ "package": {
+  "name": "TSSOP-20 (PW)",
+  "pins": 20,
+  "footprint": "TSSOP-20",
+  "from": "ipc"
+ },
+ "symbol": "TXS0108EPWR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "A1",
+   "type": "io"
+  },
+  {
+   "number": "2",
+   "name": "VCCA",
+   "type": "power"
+  },
+  {
+   "number": "3",
+   "name": "A2",
+   "type": "io"
+  },
+  {
+   "number": "4",
+   "name": "A3",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "A4",
+   "type": "io"
+  },
+  {
+   "number": "6",
+   "name": "A5",
+   "type": "io"
+  },
+  {
+   "number": "7",
+   "name": "A6",
+   "type": "io"
+  },
+  {
+   "number": "8",
+   "name": "A7",
+   "type": "io"
+  },
+  {
+   "number": "9",
+   "name": "A8",
+   "type": "io"
+  },
+  {
+   "number": "10",
+   "name": "OE",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "12",
+   "name": "B8",
+   "type": "io"
+  },
+  {
+   "number": "13",
+   "name": "B7",
+   "type": "io"
+  },
+  {
+   "number": "14",
+   "name": "B6",
+   "type": "io"
+  },
+  {
+   "number": "15",
+   "name": "B5",
+   "type": "io"
+  },
+  {
+   "number": "16",
+   "name": "B4",
+   "type": "io"
+  },
+  {
+   "number": "17",
+   "name": "B3",
+   "type": "io"
+  },
+  {
+   "number": "18",
+   "name": "B2",
+   "type": "io"
+  },
+  {
+   "number": "19",
+   "name": "VCCB",
+   "type": "power"
+  },
+  {
+   "number": "20",
+   "name": "B1",
+   "type": "io"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/txs0108e.pdf",
+  "title": "TI, TXS0108E, SCES642L, November 2024",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

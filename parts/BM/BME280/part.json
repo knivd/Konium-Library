@@ -1,0 +1,69 @@
+{
+ "format": 1,
+ "mpn": "BME280",
+ "maker": "Bosch Sensortec",
+ "device": "BME280",
+ "description": "Humidity, pressure and temperature sensor, I2C and SPI, supply 1.71 to 3.6 V",
+ "package": {
+  "name": "LGA-8",
+  "pins": 8,
+  "footprint": "LGA-8 2.5x2.5",
+  "from": "datasheet"
+ },
+ "symbol": "BME280",
+ "pins": [
+  {
+   "number": "1",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "2",
+   "name": "CSB",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "SDI",
+   "type": "io"
+  },
+  {
+   "number": "4",
+   "name": "SCK",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "SDO",
+   "type": "io"
+  },
+  {
+   "number": "6",
+   "name": "VDDIO",
+   "type": "power"
+  },
+  {
+   "number": "7",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "8",
+   "name": "VDD",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/",
+  "title": "Bosch Sensortec, BME280, BST-BME280-DS001-23, Rev 1.23, January 2022",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "format": 1,
+ "mpn": "TMC2209-LA-T",
+ "maker": "Analog Devices (Trinamic)",
+ "device": "TMC2209",
+ "description": "Stepper motor driver, quiet, to 256 microsteps, 2 A, UART, supply 4.75 to 29 V",
+ "package": {
+  "name": "QFN28",
+  "pins": 29,
+  "footprint": "QFN-28 5x5 EP3.7",
+  "from": "ipc"
+ },
+ "symbol": "TMC2209-LA-T",
+ "pins": [
+  {
+   "number": "1",
+   "name": "OB2",
+   "type": "output"
+  },
+  {
+   "number": "2",
+   "name": "ENN",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "CPO",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "CPI",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "VCP",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "SPREAD",
+   "type": "input"
+  },
+  {
+   "number": "8",
+   "name": "5VOUT",
+   "type": "passive"
+  },
+  {
+   "number": "9",
+   "name": "MS1_AD0",
+   "type": "input"
+  },
+  {
+   "number": "10",
+   "name": "MS2_AD1",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "DIAG",
+   "type": "output"
+  },
+  {
+   "number": "12",
+   "name": "INDEX",
+   "type": "output"
+  },
+  {
+   "number": "13",
+   "name": "CLK",
+   "type": "input"
+  },
+  {
+   "number": "14",
+   "name": "PDN_UART",
+   "type": "io"
+  },
+  {
+   "number": "15",
+   "name": "VCC_IO",
+   "type": "power"
+  },
+  {
+   "number": "16",
+   "name": "STEP",
+   "type": "input"
+  },
+  {
+   "number": "17",
+   "name": "VREF",
+   "type": "input"
+  },
+  {
+   "number": "18",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "19",
+   "name": "DIR",
+   "type": "input"
+  },
+  {
+   "number": "20",
+   "name": "STDBY",
+   "type": "input"
+  },
+  {
+   "number": "21",
+   "name": "OA2",
+   "type": "output"
+  },
+  {
+   "number": "22",
+   "name": "VS",
+   "type": "power"
+  },
+  {
+   "number": "23",
+   "name": "BRA",
+   "type": "passive"
+  },
+  {
+   "number": "24",
+   "name": "OA1",
+   "type": "output"
+  },
+  {
+   "number": "25",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "26",
+   "name": "OB1",
+   "type": "output"
+  },
+  {
+   "number": "27",
+   "name": "BRB",
+   "type": "passive"
+  },
+  {
+   "number": "28",
+   "name": "VS",
+   "type": "power"
+  },
+  {
+   "number": "29",
+   "name": "EP",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/tmc2209_datasheet_rev1.09.pdf",
+  "title": "Trinamic, TMC2209, Rev. 1.09, 16 February 2023",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

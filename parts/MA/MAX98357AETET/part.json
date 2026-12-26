@@ -1,0 +1,114 @@
+{
+ "format": 1,
+ "mpn": "MAX98357AETE+T",
+ "maker": "Analog Devices",
+ "device": "MAX98357A",
+ "description": "Audio amplifier, class D, 3.2 W, I2S input, supply 2.5 to 5.5 V",
+ "package": {
+  "name": "TQFN-16",
+  "pins": 17,
+  "footprint": "TQFN-16 3x3 EP1.1",
+  "from": "ipc"
+ },
+ "symbol": "MAX98357AETE+T",
+ "pins": [
+  {
+   "number": "1",
+   "name": "DIN",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "GAIN_SLOT",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "SD_MODE",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "6",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "7",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "8",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "9",
+   "name": "OUTP",
+   "type": "output"
+  },
+  {
+   "number": "10",
+   "name": "OUTN",
+   "type": "output"
+  },
+  {
+   "number": "11",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "12",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "13",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "14",
+   "name": "LRCLK",
+   "type": "input"
+  },
+  {
+   "number": "15",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "16",
+   "name": "BCLK",
+   "type": "input"
+  },
+  {
+   "number": "17",
+   "name": "EP",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98357A-MAX98357B.pdf",
+  "title": "Maxim, MAX98357A, MAX98357B, 19-6779 Rev 13, July 2019",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

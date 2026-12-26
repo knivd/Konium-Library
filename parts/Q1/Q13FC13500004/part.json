@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "Q13FC13500004",
+ "maker": "Epson",
+ "device": "FC-135",
+ "description": "Crystal, 32.768 kHz, 3.2 x 1.5 mm",
+ "package": {
+  "name": "3215, two pads",
+  "pins": 2,
+  "footprint": "Crystal 3215",
+  "from": "datasheet"
+ },
+ "symbol": "Q13FC13500004",
+ "pins": [
+  {
+   "number": "1",
+   "name": "X1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "X2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "",
+  "title": "Seiko Epson, FC-135R, FC-135, 2025",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

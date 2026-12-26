@@ -1,0 +1,74 @@
+{
+ "format": 1,
+ "mpn": "DRV8837DSGR",
+ "maker": "Texas Instruments",
+ "device": "DRV8837",
+ "description": "Motor driver, one H bridge, 1.8 A, motor supply 0 to 11 V",
+ "package": {
+  "name": "WSON-8 (DSG)",
+  "pins": 9,
+  "footprint": "WSON-8 2x2",
+  "from": "datasheet"
+ },
+ "symbol": "DRV8837DSGR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "VM",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "OUT1",
+   "type": "output"
+  },
+  {
+   "number": "3",
+   "name": "OUT2",
+   "type": "output"
+  },
+  {
+   "number": "4",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "5",
+   "name": "IN2",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "IN1",
+   "type": "input"
+  },
+  {
+   "number": "7",
+   "name": "nSLEEP",
+   "type": "input"
+  },
+  {
+   "number": "8",
+   "name": "VCC",
+   "type": "power"
+  },
+  {
+   "number": "9",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/drv8837.pdf",
+  "title": "TI, DRV883x, SLVSBA4F, April 2021",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

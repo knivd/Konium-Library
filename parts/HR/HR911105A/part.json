@@ -1,0 +1,94 @@
+{
+ "format": 1,
+ "mpn": "HR911105A",
+ "maker": "HanRun",
+ "device": "HR911105A",
+ "description": "RJ45 socket with magnetics and two LEDs, 10/100",
+ "package": {
+  "name": "RJ45, through the board",
+  "pins": 13,
+  "footprint": "RJ45 HR911105A",
+  "from": "datasheet"
+ },
+ "symbol": "HR911105A",
+ "pins": [
+  {
+   "number": "1",
+   "name": "TD+",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "TD-",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "RD+",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "TCT",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "RCT",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "RD-",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "8",
+   "name": "CHS_GND",
+   "type": "passive"
+  },
+  {
+   "number": "9",
+   "name": "GREEN_A",
+   "type": "passive"
+  },
+  {
+   "number": "10",
+   "name": "GREEN_K",
+   "type": "passive"
+  },
+  {
+   "number": "11",
+   "name": "YELLOW_K",
+   "type": "passive"
+  },
+  {
+   "number": "12",
+   "name": "YELLOW_A",
+   "type": "passive"
+  },
+  {
+   "number": "SH",
+   "name": "SHIELD",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "",
+  "title": "HanRun, RJ45 connectors with integrated magnetics, catalogue pages 12 to 15",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

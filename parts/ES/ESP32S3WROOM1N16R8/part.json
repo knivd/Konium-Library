@@ -1,0 +1,234 @@
+{
+ "format": 1,
+ "mpn": "ESP32-S3-WROOM-1-N16R8",
+ "maker": "Espressif",
+ "device": "ESP32-S3-WROOM-1",
+ "description": "Wi-Fi and Bluetooth LE module, two cores at 240 MHz, 16 MB flash, 8 MB PSRAM, USB, antenna on the board",
+ "package": {
+  "name": "Module 18 x 25.5 mm",
+  "pins": 41,
+  "footprint": "ESP32-S3-WROOM-1",
+  "from": "datasheet"
+ },
+ "symbol": "ESP32-S3-WROOM-1-N16R8",
+ "pins": [
+  {
+   "number": "1",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "2",
+   "name": "3V3",
+   "type": "power"
+  },
+  {
+   "number": "3",
+   "name": "EN",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "IO4",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "IO5",
+   "type": "io"
+  },
+  {
+   "number": "6",
+   "name": "IO6",
+   "type": "io"
+  },
+  {
+   "number": "7",
+   "name": "IO7",
+   "type": "io"
+  },
+  {
+   "number": "8",
+   "name": "IO15",
+   "type": "io"
+  },
+  {
+   "number": "9",
+   "name": "IO16",
+   "type": "io"
+  },
+  {
+   "number": "10",
+   "name": "IO17",
+   "type": "io"
+  },
+  {
+   "number": "11",
+   "name": "IO18",
+   "type": "io"
+  },
+  {
+   "number": "12",
+   "name": "IO8",
+   "type": "io"
+  },
+  {
+   "number": "13",
+   "name": "IO19",
+   "type": "io"
+  },
+  {
+   "number": "14",
+   "name": "IO20",
+   "type": "io"
+  },
+  {
+   "number": "15",
+   "name": "IO3",
+   "type": "io"
+  },
+  {
+   "number": "16",
+   "name": "IO46",
+   "type": "io"
+  },
+  {
+   "number": "17",
+   "name": "IO9",
+   "type": "io"
+  },
+  {
+   "number": "18",
+   "name": "IO10",
+   "type": "io"
+  },
+  {
+   "number": "19",
+   "name": "IO11",
+   "type": "io"
+  },
+  {
+   "number": "20",
+   "name": "IO12",
+   "type": "io"
+  },
+  {
+   "number": "21",
+   "name": "IO13",
+   "type": "io"
+  },
+  {
+   "number": "22",
+   "name": "IO14",
+   "type": "io"
+  },
+  {
+   "number": "23",
+   "name": "IO21",
+   "type": "io"
+  },
+  {
+   "number": "24",
+   "name": "IO47",
+   "type": "io"
+  },
+  {
+   "number": "25",
+   "name": "IO48",
+   "type": "io"
+  },
+  {
+   "number": "26",
+   "name": "IO45",
+   "type": "io"
+  },
+  {
+   "number": "27",
+   "name": "IO0",
+   "type": "io"
+  },
+  {
+   "number": "28",
+   "name": "IO35",
+   "type": "io"
+  },
+  {
+   "number": "29",
+   "name": "IO36",
+   "type": "io"
+  },
+  {
+   "number": "30",
+   "name": "IO37",
+   "type": "io"
+  },
+  {
+   "number": "31",
+   "name": "IO38",
+   "type": "io"
+  },
+  {
+   "number": "32",
+   "name": "IO39",
+   "type": "io"
+  },
+  {
+   "number": "33",
+   "name": "IO40",
+   "type": "io"
+  },
+  {
+   "number": "34",
+   "name": "IO41",
+   "type": "io"
+  },
+  {
+   "number": "35",
+   "name": "IO42",
+   "type": "io"
+  },
+  {
+   "number": "36",
+   "name": "RXD0",
+   "type": "io"
+  },
+  {
+   "number": "37",
+   "name": "TXD0",
+   "type": "io"
+  },
+  {
+   "number": "38",
+   "name": "IO2",
+   "type": "io"
+  },
+  {
+   "number": "39",
+   "name": "IO1",
+   "type": "io"
+  },
+  {
+   "number": "40",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "41",
+   "name": "EPAD",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+  "title": "Espressif, ESP32-S3-WROOM-1, ESP32-S3-WROOM-1U, v1.8",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

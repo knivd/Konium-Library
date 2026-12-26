@@ -1,0 +1,89 @@
+{
+ "format": 1,
+ "mpn": "VL53L0CXV0DH/1",
+ "maker": "STMicroelectronics",
+ "device": "VL53L0X",
+ "description": "Distance sensor by the time of flight, to 2 m, I2C, supply 2.6 to 3.5 V",
+ "package": {
+  "name": "Optical LGA12",
+  "pins": 12,
+  "footprint": "LGA-12 2.4x4.4",
+  "from": "datasheet"
+ },
+ "symbol": "VL53L0CXV0DH/1",
+ "pins": [
+  {
+   "number": "1",
+   "name": "AVDDVCSEL",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "AVSSVCSEL",
+   "type": "ground"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "GND2",
+   "type": "ground"
+  },
+  {
+   "number": "5",
+   "name": "XSHUT",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "GND3",
+   "type": "ground"
+  },
+  {
+   "number": "7",
+   "name": "GPIO1",
+   "type": "oc"
+  },
+  {
+   "number": "8",
+   "name": "DNC",
+   "type": "nc"
+  },
+  {
+   "number": "9",
+   "name": "SDA",
+   "type": "io"
+  },
+  {
+   "number": "10",
+   "name": "SCL",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "AVDD",
+   "type": "power"
+  },
+  {
+   "number": "12",
+   "name": "GND4",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.st.com/resource/en/datasheet/vl53l0x.pdf",
+  "title": "ST, VL53L0X, DS11555 Rev 6, June 2024",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

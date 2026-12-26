@@ -1,0 +1,79 @@
+{
+ "format": 1,
+ "mpn": "TPD4E05U06DQAR",
+ "maker": "Texas Instruments",
+ "device": "TPD4E05U06",
+ "description": "ESD protection for four fast lines, 0.5 pF, 5.5 V",
+ "package": {
+  "name": "USON-10 (DQA)",
+  "pins": 10,
+  "footprint": "USON-10",
+  "from": "datasheet"
+ },
+ "symbol": "TPD4E05U06DQAR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "D1+",
+   "type": "io"
+  },
+  {
+   "number": "2",
+   "name": "D1-",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "D2+",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "D2-",
+   "type": "io"
+  },
+  {
+   "number": "6",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "7",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "8",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "9",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "10",
+   "name": "NC",
+   "type": "nc"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf",
+  "title": "TI, TPDxE05U06, SLVSBO7O, August 2024",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

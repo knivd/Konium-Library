@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "mpn": "BH1750FVI-TR",
+ "maker": "ROHM",
+ "device": "BH1750FVI",
+ "description": "Light sensor, 1 to 65535 lux, I2C, supply 2.4 to 3.6 V",
+ "package": {
+  "name": "WSOF6I",
+  "pins": 6,
+  "footprint": "WSOF-6",
+  "from": "ipc"
+ },
+ "symbol": "BH1750FVI-TR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "VCC",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "ADDR",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "SDA",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "DVI",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "SCL",
+   "type": "input"
+  }
+ ],
+ "datasheet": {
+  "url": "",
+  "title": "ROHM, BH1750FVI, 2009.04, Rev. B",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "format": 1,
+ "mpn": "FT232RL-REEL",
+ "maker": "FTDI",
+ "device": "FT232R",
+ "description": "USB to serial converter with its own clock and settings memory",
+ "package": {
+  "name": "SSOP-28",
+  "pins": 28,
+  "footprint": "SSOP-28",
+  "from": "ipc"
+ },
+ "symbol": "FT232RL-REEL",
+ "pins": [
+  {
+   "number": "1",
+   "name": "TXD",
+   "type": "output"
+  },
+  {
+   "number": "2",
+   "name": "DTR",
+   "type": "output"
+  },
+  {
+   "number": "3",
+   "name": "RTS",
+   "type": "output"
+  },
+  {
+   "number": "4",
+   "name": "VCCIO",
+   "type": "power"
+  },
+  {
+   "number": "5",
+   "name": "RXD",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "RI",
+   "type": "input"
+  },
+  {
+   "number": "7",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "8",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "9",
+   "name": "DSR",
+   "type": "input"
+  },
+  {
+   "number": "10",
+   "name": "DCD",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "CTS",
+   "type": "input"
+  },
+  {
+   "number": "12",
+   "name": "CBUS4",
+   "type": "io"
+  },
+  {
+   "number": "13",
+   "name": "CBUS2",
+   "type": "io"
+  },
+  {
+   "number": "14",
+   "name": "CBUS3",
+   "type": "io"
+  },
+  {
+   "number": "15",
+   "name": "USBDP",
+   "type": "io"
+  },
+  {
+   "number": "16",
+   "name": "USBDM",
+   "type": "io"
+  },
+  {
+   "number": "17",
+   "name": "3V3OUT",
+   "type": "passive"
+  },
+  {
+   "number": "18",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "19",
+   "name": "RESET",
+   "type": "input"
+  },
+  {
+   "number": "20",
+   "name": "VCC",
+   "type": "power"
+  },
+  {
+   "number": "21",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "22",
+   "name": "CBUS1",
+   "type": "io"
+  },
+  {
+   "number": "23",
+   "name": "CBUS0",
+   "type": "io"
+  },
+  {
+   "number": "24",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "25",
+   "name": "AGND",
+   "type": "ground"
+  },
+  {
+   "number": "26",
+   "name": "TEST",
+   "type": "input"
+  },
+  {
+   "number": "27",
+   "name": "OSCI",
+   "type": "input"
+  },
+  {
+   "number": "28",
+   "name": "OSCO",
+   "type": "output"
+  }
+ ],
+ "datasheet": {
+  "url": "https://ftdichip.com/wp-content/uploads/2020/08/DS_FT232R.pdf",
+  "title": "FTDI, FT232R, FT_000053, version 2.16",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

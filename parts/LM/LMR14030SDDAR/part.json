@@ -1,0 +1,74 @@
+{
+ "format": 1,
+ "mpn": "LMR14030SDDAR",
+ "maker": "Texas Instruments",
+ "device": "LMR14030",
+ "description": "Step-down converter, 3.5 A, to 2.2 MHz, input 4 to 40 V",
+ "package": {
+  "name": "SO PowerPAD-8 (DDA)",
+  "pins": 9,
+  "footprint": "HSOIC-8",
+  "from": "datasheet"
+ },
+ "symbol": "LMR14030SDDAR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "BOOT",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "VIN",
+   "type": "power"
+  },
+  {
+   "number": "3",
+   "name": "EN",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "RT/SYNC",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "FB",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "SS",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "8",
+   "name": "SW",
+   "type": "output"
+  },
+  {
+   "number": "9",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/lmr14030.pdf",
+  "title": "TI, LMR14030, SNVSA81B, December 2024",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

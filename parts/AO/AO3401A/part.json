@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "AO3401A",
+ "maker": "Alpha & Omega Semiconductor",
+ "device": "AO3401A",
+ "description": "P-channel MOSFET, -30 V, -4 A, 50 mOhm at -10 V",
+ "package": {
+  "name": "SOT23",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "AO3401A",
+ "pins": [
+  {
+   "number": "1",
+   "name": "G",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "S",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "D",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.aosmd.com/res/datasheets/AO3401A.pdf",
+  "title": "Alpha and Omega Semiconductor, AO3401A, Rev. 3.1, December 2023",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

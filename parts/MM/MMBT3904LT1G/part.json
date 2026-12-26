@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "MMBT3904LT1G",
+ "maker": "onsemi",
+ "device": "MMBT3904L",
+ "description": "NPN transistor, 40 V, 200 mA",
+ "package": {
+  "name": "SOT-23 (case 318)",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "MMBT3904LT1G",
+ "pins": [
+  {
+   "number": "1",
+   "name": "B",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "E",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "C",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.onsemi.com/pdf/datasheet/mmbt3904lt1-d.pdf",
+  "title": "onsemi, MMBT3904LT1/D, Rev. 15, September 2026",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

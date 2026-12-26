@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "DS18B20+",
+ "maker": "Analog Devices",
+ "device": "DS18B20",
+ "description": "Temperature sensor, 1-Wire, 9 to 12 bits, 0.5 degree from -10 to 85, supply 3 to 5.5 V",
+ "package": {
+  "name": "TO-92",
+  "pins": 3,
+  "footprint": "TO-92",
+  "from": "ipc"
+ },
+ "symbol": "DS18B20+",
+ "pins": [
+  {
+   "number": "1",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "2",
+   "name": "DQ",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "VDD",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/DS18B20.pdf",
+  "title": "Maxim, DS18B20",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

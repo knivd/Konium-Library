@@ -1,0 +1,99 @@
+{
+ "format": 1,
+ "mpn": "BMI270",
+ "maker": "Bosch Sensortec",
+ "device": "BMI270",
+ "description": "Accelerometer and gyroscope for wearables, three axes each, 16 g, 2000 degrees per second, I2C, SPI",
+ "package": {
+  "name": "LGA-14",
+  "pins": 14,
+  "footprint": "LGA-14 3x2.5",
+  "from": "datasheet"
+ },
+ "symbol": "BMI270",
+ "pins": [
+  {
+   "number": "1",
+   "name": "SDO",
+   "type": "io"
+  },
+  {
+   "number": "2",
+   "name": "ASDx",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "ASCx",
+   "type": "io"
+  },
+  {
+   "number": "4",
+   "name": "INT1",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "VDDIO",
+   "type": "power"
+  },
+  {
+   "number": "6",
+   "name": "GNDIO",
+   "type": "ground"
+  },
+  {
+   "number": "7",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "8",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "9",
+   "name": "INT2",
+   "type": "io"
+  },
+  {
+   "number": "10",
+   "name": "OCSB",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "OSDO",
+   "type": "output"
+  },
+  {
+   "number": "12",
+   "name": "CSB",
+   "type": "input"
+  },
+  {
+   "number": "13",
+   "name": "SCX",
+   "type": "input"
+  },
+  {
+   "number": "14",
+   "name": "SDX",
+   "type": "io"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.bosch-sensortec.com/products/motion-sensors/imus/bmi270/",
+  "title": "Bosch Sensortec, BMI270, BST-BMI270-DS000-08",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

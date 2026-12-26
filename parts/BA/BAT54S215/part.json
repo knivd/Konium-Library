@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "BAT54S,215",
+ "maker": "Nexperia",
+ "device": "BAT54S",
+ "description": "Two Schottky diodes in series, 30 V, 200 mA",
+ "package": {
+  "name": "SOT23",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "BAT54S,215",
+ "pins": [
+  {
+   "number": "1",
+   "name": "A1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "K2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "K1/A2",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://assets.nexperia.com/documents/data-sheet/BAT54_SER.pdf",
+  "title": "Nexperia, BAT54 series, v.6, 1 July 2022",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

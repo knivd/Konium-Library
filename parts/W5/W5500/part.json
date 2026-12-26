@@ -1,0 +1,269 @@
+{
+ "format": 1,
+ "mpn": "W5500",
+ "maker": "WIZnet",
+ "device": "W5500",
+ "description": "Ethernet controller, 10/100, TCP/IP in hardware, eight sockets, SPI, supply 3.3 V",
+ "package": {
+  "name": "LQFP-48",
+  "pins": 48,
+  "footprint": "LQFP-48",
+  "from": "ipc"
+ },
+ "symbol": "W5500",
+ "pins": [
+  {
+   "number": "1",
+   "name": "TXN",
+   "type": "output"
+  },
+  {
+   "number": "2",
+   "name": "TXP",
+   "type": "output"
+  },
+  {
+   "number": "3",
+   "name": "AGND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "AVDD",
+   "type": "power"
+  },
+  {
+   "number": "5",
+   "name": "RXN",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "RXP",
+   "type": "input"
+  },
+  {
+   "number": "7",
+   "name": "DNC",
+   "type": "nc"
+  },
+  {
+   "number": "8",
+   "name": "AVDD",
+   "type": "power"
+  },
+  {
+   "number": "9",
+   "name": "AGND",
+   "type": "ground"
+  },
+  {
+   "number": "10",
+   "name": "EXRES1",
+   "type": "passive"
+  },
+  {
+   "number": "11",
+   "name": "AVDD",
+   "type": "power"
+  },
+  {
+   "number": "12",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "13",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "14",
+   "name": "AGND",
+   "type": "ground"
+  },
+  {
+   "number": "15",
+   "name": "AVDD",
+   "type": "power"
+  },
+  {
+   "number": "16",
+   "name": "AGND",
+   "type": "ground"
+  },
+  {
+   "number": "17",
+   "name": "AVDD",
+   "type": "power"
+  },
+  {
+   "number": "18",
+   "name": "VBG",
+   "type": "passive"
+  },
+  {
+   "number": "19",
+   "name": "AGND",
+   "type": "ground"
+  },
+  {
+   "number": "20",
+   "name": "TOCAP",
+   "type": "passive"
+  },
+  {
+   "number": "21",
+   "name": "AVDD",
+   "type": "power"
+  },
+  {
+   "number": "22",
+   "name": "1V2O",
+   "type": "passive"
+  },
+  {
+   "number": "23",
+   "name": "RSVD",
+   "type": "passive"
+  },
+  {
+   "number": "24",
+   "name": "SPDLED",
+   "type": "output"
+  },
+  {
+   "number": "25",
+   "name": "LINKLED",
+   "type": "output"
+  },
+  {
+   "number": "26",
+   "name": "DUPLED",
+   "type": "output"
+  },
+  {
+   "number": "27",
+   "name": "ACTLED",
+   "type": "output"
+  },
+  {
+   "number": "28",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "29",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "30",
+   "name": "XI/CLKIN",
+   "type": "input"
+  },
+  {
+   "number": "31",
+   "name": "XO",
+   "type": "output"
+  },
+  {
+   "number": "32",
+   "name": "SCSn",
+   "type": "input"
+  },
+  {
+   "number": "33",
+   "name": "SCLK",
+   "type": "input"
+  },
+  {
+   "number": "34",
+   "name": "MISO",
+   "type": "output"
+  },
+  {
+   "number": "35",
+   "name": "MOSI",
+   "type": "input"
+  },
+  {
+   "number": "36",
+   "name": "INTn",
+   "type": "output"
+  },
+  {
+   "number": "37",
+   "name": "RSTn",
+   "type": "input"
+  },
+  {
+   "number": "38",
+   "name": "RSVD",
+   "type": "passive"
+  },
+  {
+   "number": "39",
+   "name": "RSVD",
+   "type": "passive"
+  },
+  {
+   "number": "40",
+   "name": "RSVD",
+   "type": "passive"
+  },
+  {
+   "number": "41",
+   "name": "RSVD",
+   "type": "passive"
+  },
+  {
+   "number": "42",
+   "name": "RSVD",
+   "type": "passive"
+  },
+  {
+   "number": "43",
+   "name": "PMODE2",
+   "type": "input"
+  },
+  {
+   "number": "44",
+   "name": "PMODE1",
+   "type": "input"
+  },
+  {
+   "number": "45",
+   "name": "PMODE0",
+   "type": "input"
+  },
+  {
+   "number": "46",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "47",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "48",
+   "name": "AGND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://docs.wiznet.io/Product/iEthernet/W5500/datasheet",
+  "title": "WIZnet, W5500, v1.0.2, November 2013",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

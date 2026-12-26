@@ -1,0 +1,99 @@
+{
+ "format": 1,
+ "mpn": "SN74HC00DR",
+ "maker": "Texas Instruments",
+ "device": "SN74HC00",
+ "description": "Four NAND gates of two inputs, supply 2 to 6 V",
+ "package": {
+  "name": "SOIC-14 (D)",
+  "pins": 14,
+  "footprint": "SOIC-14",
+  "from": "ipc"
+ },
+ "symbol": "SN74HC00DR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1A",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "1B",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "1Y",
+   "type": "output"
+  },
+  {
+   "number": "4",
+   "name": "2A",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "2B",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "2Y",
+   "type": "output"
+  },
+  {
+   "number": "7",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "8",
+   "name": "3Y",
+   "type": "output"
+  },
+  {
+   "number": "9",
+   "name": "3A",
+   "type": "input"
+  },
+  {
+   "number": "10",
+   "name": "3B",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "4Y",
+   "type": "output"
+  },
+  {
+   "number": "12",
+   "name": "4A",
+   "type": "input"
+  },
+  {
+   "number": "13",
+   "name": "4B",
+   "type": "input"
+  },
+  {
+   "number": "14",
+   "name": "VCC",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/sn74hc00.pdf",
+  "title": "TI, SNx4HC00, SCLS181H, August 2021",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "format": 1,
+ "mpn": "PCA9685PW,118",
+ "maker": "NXP",
+ "device": "PCA9685",
+ "description": "LED or servo driver, 16 channels, 12 bits, I2C, supply 2.3 to 5.5 V",
+ "package": {
+  "name": "TSSOP28",
+  "pins": 28,
+  "footprint": "TSSOP-28",
+  "from": "ipc"
+ },
+ "symbol": "PCA9685PW,118",
+ "pins": [
+  {
+   "number": "1",
+   "name": "A0",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "A1",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "A2",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "A3",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "A4",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "LED0",
+   "type": "output"
+  },
+  {
+   "number": "7",
+   "name": "LED1",
+   "type": "output"
+  },
+  {
+   "number": "8",
+   "name": "LED2",
+   "type": "output"
+  },
+  {
+   "number": "9",
+   "name": "LED3",
+   "type": "output"
+  },
+  {
+   "number": "10",
+   "name": "LED4",
+   "type": "output"
+  },
+  {
+   "number": "11",
+   "name": "LED5",
+   "type": "output"
+  },
+  {
+   "number": "12",
+   "name": "LED6",
+   "type": "output"
+  },
+  {
+   "number": "13",
+   "name": "LED7",
+   "type": "output"
+  },
+  {
+   "number": "14",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "15",
+   "name": "LED8",
+   "type": "output"
+  },
+  {
+   "number": "16",
+   "name": "LED9",
+   "type": "output"
+  },
+  {
+   "number": "17",
+   "name": "LED10",
+   "type": "output"
+  },
+  {
+   "number": "18",
+   "name": "LED11",
+   "type": "output"
+  },
+  {
+   "number": "19",
+   "name": "LED12",
+   "type": "output"
+  },
+  {
+   "number": "20",
+   "name": "LED13",
+   "type": "output"
+  },
+  {
+   "number": "21",
+   "name": "LED14",
+   "type": "output"
+  },
+  {
+   "number": "22",
+   "name": "LED15",
+   "type": "output"
+  },
+  {
+   "number": "23",
+   "name": "OE",
+   "type": "input"
+  },
+  {
+   "number": "24",
+   "name": "A5",
+   "type": "input"
+  },
+  {
+   "number": "25",
+   "name": "EXTCLK",
+   "type": "input"
+  },
+  {
+   "number": "26",
+   "name": "SCL",
+   "type": "input"
+  },
+  {
+   "number": "27",
+   "name": "SDA",
+   "type": "io"
+  },
+  {
+   "number": "28",
+   "name": "VDD",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf",
+  "title": "NXP, PCA9685, Rev. 4, 16 April 2015",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

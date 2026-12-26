@@ -1,0 +1,109 @@
+{
+ "format": 1,
+ "mpn": "DS3231SN#T&R",
+ "maker": "Analog Devices",
+ "device": "DS3231",
+ "description": "Real-time clock with its own crystal, 2 ppm from 0 to 40 degrees, I2C, supply 2.3 to 5.5 V",
+ "package": {
+  "name": "SO-16 (300 mil)",
+  "pins": 16,
+  "footprint": "SOIC-16W",
+  "from": "ipc"
+ },
+ "symbol": "DS3231SN#T&R",
+ "pins": [
+  {
+   "number": "1",
+   "name": "32kHz",
+   "type": "oc"
+  },
+  {
+   "number": "2",
+   "name": "VCC",
+   "type": "power"
+  },
+  {
+   "number": "3",
+   "name": "INT/SQW",
+   "type": "oc"
+  },
+  {
+   "number": "4",
+   "name": "RST",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "NC",
+   "type": "ground"
+  },
+  {
+   "number": "6",
+   "name": "NC",
+   "type": "ground"
+  },
+  {
+   "number": "7",
+   "name": "NC",
+   "type": "ground"
+  },
+  {
+   "number": "8",
+   "name": "NC",
+   "type": "ground"
+  },
+  {
+   "number": "9",
+   "name": "NC",
+   "type": "ground"
+  },
+  {
+   "number": "10",
+   "name": "NC",
+   "type": "ground"
+  },
+  {
+   "number": "11",
+   "name": "NC",
+   "type": "ground"
+  },
+  {
+   "number": "12",
+   "name": "NC",
+   "type": "ground"
+  },
+  {
+   "number": "13",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "14",
+   "name": "VBAT",
+   "type": "power"
+  },
+  {
+   "number": "15",
+   "name": "SDA",
+   "type": "io"
+  },
+  {
+   "number": "16",
+   "name": "SCL",
+   "type": "input"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/DS3231.pdf",
+  "title": "Maxim, DS3231, Rev 4, October 2006",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

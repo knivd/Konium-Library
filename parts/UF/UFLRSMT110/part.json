@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "U.FL-R-SMT-1(10)",
+ "maker": "Hirose",
+ "device": "U.FL-R-SMT-1",
+ "description": "Coaxial connector, 50 Ohm, to 6 GHz, 1.25 mm high",
+ "package": {
+  "name": "U.FL",
+  "pins": 2,
+  "footprint": "U.FL",
+  "from": "datasheet"
+ },
+ "symbol": "U.FL-R-SMT-1(10)",
+ "pins": [
+  {
+   "number": "1",
+   "name": "SIG",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "",
+  "title": "Hirose, U.FL series, catalogue of September 2024",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

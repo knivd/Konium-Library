@@ -1,0 +1,39 @@
+{
+ "format": 1,
+ "mpn": "SMAJ5.0A",
+ "maker": "Littelfuse",
+ "device": "SMAJ5.0A",
+ "description": "Transient suppressor, one way, 5 V, 400 W, clamps at 9.2 V",
+ "package": {
+  "name": "DO-214AC (SMA)",
+  "pins": 2,
+  "footprint": "SMA",
+  "from": "ipc"
+ },
+ "symbol": "SMAJ5.0A",
+ "pins": [
+  {
+   "number": "1",
+   "name": "K",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "A",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smaj/smaj5-0a",
+  "title": "Littelfuse, SMAJ5.0A, product page",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

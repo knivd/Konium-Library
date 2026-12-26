@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "mpn": "PRTR5V0U2X,215",
+ "maker": "Nexperia",
+ "device": "PRTR5V0U2X",
+ "description": "ESD protection for two fast lines and their supply, 1 pF, 5.5 V",
+ "package": {
+  "name": "SOT143B",
+  "pins": 4,
+  "footprint": "SOT-143B",
+  "from": "datasheet"
+ },
+ "symbol": "PRTR5V0U2X,215",
+ "pins": [
+  {
+   "number": "1",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "2",
+   "name": "I/O1",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "I/O2",
+   "type": "io"
+  },
+  {
+   "number": "4",
+   "name": "VCC",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://assets.nexperia.com/documents/data-sheet/PRTR5V0U2X.pdf",
+  "title": "Nexperia, PRTR5V0U2X, 1 April 2023",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

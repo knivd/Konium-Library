@@ -1,0 +1,84 @@
+{
+ "format": 1,
+ "mpn": "BQ24040DSQR",
+ "maker": "Texas Instruments",
+ "device": "BQ24040",
+ "description": "Linear charger for one lithium cell, to 1 A, input to 30 V",
+ "package": {
+  "name": "WSON-10 (DSQ)",
+  "pins": 11,
+  "footprint": "WSON-10 2x2",
+  "from": "datasheet"
+ },
+ "symbol": "BQ24040DSQR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "IN",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "ISET",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "PRE-TERM",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "PG",
+   "type": "oc"
+  },
+  {
+   "number": "6",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "7",
+   "name": "ISET2",
+   "type": "input"
+  },
+  {
+   "number": "8",
+   "name": "CHG",
+   "type": "oc"
+  },
+  {
+   "number": "9",
+   "name": "TS",
+   "type": "input"
+  },
+  {
+   "number": "10",
+   "name": "OUT",
+   "type": "power"
+  },
+  {
+   "number": "11",
+   "name": "VSS",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/bq24040.pdf",
+  "title": "TI, BQ2404x, SLUS941H, February 2021",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

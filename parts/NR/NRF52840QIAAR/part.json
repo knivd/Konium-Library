@@ -1,0 +1,399 @@
+{
+ "format": 1,
+ "mpn": "NRF52840-QIAA-R",
+ "maker": "Nordic Semiconductor",
+ "device": "nRF52840",
+ "description": "Radio microcontroller, Bluetooth, Thread, Zigbee, Cortex-M4F at 64 MHz, 1 MB flash, 256 KB RAM, USB",
+ "package": {
+  "name": "aQFN73",
+  "pins": 74,
+  "footprint": "aQFN-73 7x7",
+  "from": "drawn"
+ },
+ "symbol": "NRF52840-QIAA-R",
+ "pins": [
+  {
+   "number": "74",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "A8",
+   "name": "P0.31/AIN7",
+   "type": "io"
+  },
+  {
+   "number": "A10",
+   "name": "P0.29/AIN5",
+   "type": "io"
+  },
+  {
+   "number": "A12",
+   "name": "P0.02/AIN0",
+   "type": "io"
+  },
+  {
+   "number": "A14",
+   "name": "P1.15",
+   "type": "io"
+  },
+  {
+   "number": "A16",
+   "name": "P1.13",
+   "type": "io"
+  },
+  {
+   "number": "A18",
+   "name": "DEC2",
+   "type": "passive"
+  },
+  {
+   "number": "A20",
+   "name": "P1.10",
+   "type": "io"
+  },
+  {
+   "number": "A22",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "A23",
+   "name": "XC2",
+   "type": "output"
+  },
+  {
+   "number": "B1",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "B3",
+   "name": "DCC",
+   "type": "passive"
+  },
+  {
+   "number": "B5",
+   "name": "DEC4",
+   "type": "passive"
+  },
+  {
+   "number": "B7",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "B9",
+   "name": "P0.30/AIN6",
+   "type": "io"
+  },
+  {
+   "number": "B11",
+   "name": "P0.28/AIN4",
+   "type": "io"
+  },
+  {
+   "number": "B13",
+   "name": "P0.03/AIN1",
+   "type": "io"
+  },
+  {
+   "number": "B15",
+   "name": "P1.14",
+   "type": "io"
+  },
+  {
+   "number": "B17",
+   "name": "P1.12",
+   "type": "io"
+  },
+  {
+   "number": "B19",
+   "name": "P1.11",
+   "type": "io"
+  },
+  {
+   "number": "B24",
+   "name": "XC1",
+   "type": "input"
+  },
+  {
+   "number": "C1",
+   "name": "DEC1",
+   "type": "passive"
+  },
+  {
+   "number": "D2",
+   "name": "P0.00/XL1",
+   "type": "io"
+  },
+  {
+   "number": "D23",
+   "name": "DEC3",
+   "type": "passive"
+  },
+  {
+   "number": "E24",
+   "name": "DEC6",
+   "type": "passive"
+  },
+  {
+   "number": "F2",
+   "name": "P0.01/XL2",
+   "type": "io"
+  },
+  {
+   "number": "F23",
+   "name": "VSS_PA",
+   "type": "ground"
+  },
+  {
+   "number": "G1",
+   "name": "P0.26",
+   "type": "io"
+  },
+  {
+   "number": "H2",
+   "name": "P0.27",
+   "type": "io"
+  },
+  {
+   "number": "H23",
+   "name": "ANT",
+   "type": "io"
+  },
+  {
+   "number": "J1",
+   "name": "P0.04/AIN2",
+   "type": "io"
+  },
+  {
+   "number": "J24",
+   "name": "P0.10/NFC2",
+   "type": "io"
+  },
+  {
+   "number": "K2",
+   "name": "P0.05/AIN3",
+   "type": "io"
+  },
+  {
+   "number": "L1",
+   "name": "P0.06",
+   "type": "io"
+  },
+  {
+   "number": "L24",
+   "name": "P0.09/NFC1",
+   "type": "io"
+  },
+  {
+   "number": "M2",
+   "name": "P0.07",
+   "type": "io"
+  },
+  {
+   "number": "N1",
+   "name": "P0.08",
+   "type": "io"
+  },
+  {
+   "number": "N24",
+   "name": "DEC5",
+   "type": "passive"
+  },
+  {
+   "number": "P2",
+   "name": "P1.08",
+   "type": "io"
+  },
+  {
+   "number": "P23",
+   "name": "P1.07",
+   "type": "io"
+  },
+  {
+   "number": "R1",
+   "name": "P1.09",
+   "type": "io"
+  },
+  {
+   "number": "R24",
+   "name": "P1.06",
+   "type": "io"
+  },
+  {
+   "number": "T2",
+   "name": "P0.11",
+   "type": "io"
+  },
+  {
+   "number": "T23",
+   "name": "P1.05",
+   "type": "io"
+  },
+  {
+   "number": "U1",
+   "name": "P0.12",
+   "type": "io"
+  },
+  {
+   "number": "U24",
+   "name": "P1.04",
+   "type": "io"
+  },
+  {
+   "number": "V23",
+   "name": "P1.03",
+   "type": "io"
+  },
+  {
+   "number": "W1",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "W24",
+   "name": "P1.02",
+   "type": "io"
+  },
+  {
+   "number": "Y2",
+   "name": "VDDH",
+   "type": "power"
+  },
+  {
+   "number": "Y23",
+   "name": "P1.01",
+   "type": "io"
+  },
+  {
+   "number": "AA24",
+   "name": "SWDCLK",
+   "type": "input"
+  },
+  {
+   "number": "AB2",
+   "name": "DCCH",
+   "type": "passive"
+  },
+  {
+   "number": "AC5",
+   "name": "DECUSB",
+   "type": "passive"
+  },
+  {
+   "number": "AC9",
+   "name": "P0.14",
+   "type": "io"
+  },
+  {
+   "number": "AC11",
+   "name": "P0.16",
+   "type": "io"
+  },
+  {
+   "number": "AC13",
+   "name": "P0.18/RESET",
+   "type": "io"
+  },
+  {
+   "number": "AC15",
+   "name": "P0.19",
+   "type": "io"
+  },
+  {
+   "number": "AC17",
+   "name": "P0.21",
+   "type": "io"
+  },
+  {
+   "number": "AC19",
+   "name": "P0.23",
+   "type": "io"
+  },
+  {
+   "number": "AC21",
+   "name": "P0.25",
+   "type": "io"
+  },
+  {
+   "number": "AC24",
+   "name": "SWDIO",
+   "type": "io"
+  },
+  {
+   "number": "AD2",
+   "name": "VBUS",
+   "type": "power"
+  },
+  {
+   "number": "AD4",
+   "name": "D-",
+   "type": "io"
+  },
+  {
+   "number": "AD6",
+   "name": "D+",
+   "type": "io"
+  },
+  {
+   "number": "AD8",
+   "name": "P0.13",
+   "type": "io"
+  },
+  {
+   "number": "AD10",
+   "name": "P0.15",
+   "type": "io"
+  },
+  {
+   "number": "AD12",
+   "name": "P0.17",
+   "type": "io"
+  },
+  {
+   "number": "AD14",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "AD16",
+   "name": "P0.20",
+   "type": "io"
+  },
+  {
+   "number": "AD18",
+   "name": "P0.22",
+   "type": "io"
+  },
+  {
+   "number": "AD20",
+   "name": "P0.24",
+   "type": "io"
+  },
+  {
+   "number": "AD22",
+   "name": "P1.00",
+   "type": "io"
+  },
+  {
+   "number": "AD23",
+   "name": "VDD",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.nordicsemi.com/Products/nRF52840",
+  "title": "Nordic Semiconductor, nRF52840, v1.11",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

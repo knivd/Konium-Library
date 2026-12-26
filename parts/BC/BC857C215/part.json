@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "BC857C,215",
+ "maker": "Nexperia",
+ "device": "BC857C",
+ "description": "PNP transistor, 45 V, 100 mA, gain 420 to 800",
+ "package": {
+  "name": "SOT23",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "BC857C,215",
+ "pins": [
+  {
+   "number": "1",
+   "name": "B",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "E",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "C",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://assets.nexperia.com/documents/data-sheet/BC856_BC857_BC858.pdf",
+  "title": "Nexperia, BC856, BC857, BC858, v.9, 1 July 2022",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

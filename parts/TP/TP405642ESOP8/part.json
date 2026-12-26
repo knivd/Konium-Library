@@ -1,0 +1,74 @@
+{
+ "format": 1,
+ "mpn": "TP4056-42-ESOP8",
+ "maker": "NanJing Top Power",
+ "device": "TP4056",
+ "description": "Linear charger for one lithium cell, 4.2 V, to 1 A",
+ "package": {
+  "name": "ESOP-8",
+  "pins": 9,
+  "footprint": "ESOP-8",
+  "from": "ipc"
+ },
+ "symbol": "TP4056-42-ESOP8",
+ "pins": [
+  {
+   "number": "1",
+   "name": "TEMP",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "PROG",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "VCC",
+   "type": "power"
+  },
+  {
+   "number": "5",
+   "name": "BAT",
+   "type": "power"
+  },
+  {
+   "number": "6",
+   "name": "STDBY",
+   "type": "oc"
+  },
+  {
+   "number": "7",
+   "name": "CHRG",
+   "type": "oc"
+  },
+  {
+   "number": "8",
+   "name": "CE",
+   "type": "input"
+  },
+  {
+   "number": "9",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "",
+  "title": "NanJing Top Power, TP4056, REV 2.4",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

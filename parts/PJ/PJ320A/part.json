@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "mpn": "PJ-320A",
+ "maker": "XKB Connection",
+ "device": "PJ-320A",
+ "description": "Jack, 3.5 mm, four contacts, through the board",
+ "package": {
+  "name": "Jack, 3.5 mm",
+  "pins": 4,
+  "footprint": "Jack PJ-320A",
+  "from": "datasheet"
+ },
+ "symbol": "PJ-320A",
+ "pins": [
+  {
+   "number": "2",
+   "name": "RING2",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "RING1",
+   "type": "passive"
+  },
+  {
+   "number": "4",
+   "name": "TIP",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "SLEEVE",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "",
+  "title": "XKB Connection, PJ-320A",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

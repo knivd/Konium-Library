@@ -1,0 +1,154 @@
+{
+ "format": 1,
+ "mpn": "SX1262IMLTRT",
+ "maker": "Semtech",
+ "device": "SX1262",
+ "description": "LoRa transceiver, 150 to 960 MHz, 22 dBm, SPI, supply 1.8 to 3.7 V",
+ "package": {
+  "name": "QFN-24",
+  "pins": 25,
+  "footprint": "QFN-24 4x4 EP2.7",
+  "from": "datasheet"
+ },
+ "symbol": "SX1262IMLTRT",
+ "pins": [
+  {
+   "number": "1",
+   "name": "VDD_IN",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "3",
+   "name": "XTA",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "XTB",
+   "type": "output"
+  },
+  {
+   "number": "5",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "6",
+   "name": "DIO3",
+   "type": "io"
+  },
+  {
+   "number": "7",
+   "name": "VREG",
+   "type": "passive"
+  },
+  {
+   "number": "8",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "9",
+   "name": "DCC_SW",
+   "type": "passive"
+  },
+  {
+   "number": "10",
+   "name": "VBAT",
+   "type": "power"
+  },
+  {
+   "number": "11",
+   "name": "VBAT_IO",
+   "type": "power"
+  },
+  {
+   "number": "12",
+   "name": "DIO2",
+   "type": "io"
+  },
+  {
+   "number": "13",
+   "name": "DIO1",
+   "type": "io"
+  },
+  {
+   "number": "14",
+   "name": "BUSY",
+   "type": "output"
+  },
+  {
+   "number": "15",
+   "name": "NRESET",
+   "type": "input"
+  },
+  {
+   "number": "16",
+   "name": "MISO",
+   "type": "output"
+  },
+  {
+   "number": "17",
+   "name": "MOSI",
+   "type": "input"
+  },
+  {
+   "number": "18",
+   "name": "SCK",
+   "type": "input"
+  },
+  {
+   "number": "19",
+   "name": "NSS",
+   "type": "input"
+  },
+  {
+   "number": "20",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "21",
+   "name": "RFI_P",
+   "type": "input"
+  },
+  {
+   "number": "22",
+   "name": "RFI_N",
+   "type": "input"
+  },
+  {
+   "number": "23",
+   "name": "RFO",
+   "type": "output"
+  },
+  {
+   "number": "24",
+   "name": "VR_PA",
+   "type": "passive"
+  },
+  {
+   "number": "25",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.semtech.com/products/wireless-rf/lora-connect/sx1262",
+  "title": "Semtech, SX1261/2, DS.SX1261-2.W.APP, Rev. 2.1, December 2021",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

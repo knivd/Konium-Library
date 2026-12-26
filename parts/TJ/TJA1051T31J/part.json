@@ -1,0 +1,69 @@
+{
+ "format": 1,
+ "mpn": "TJA1051T/3/1J",
+ "maker": "NXP",
+ "device": "TJA1051T/3",
+ "description": "CAN transceiver, 5 Mbit/s, supply 5 V, inputs and outputs from 2.8 to 5.5 V",
+ "package": {
+  "name": "SO8",
+  "pins": 8,
+  "footprint": "SOIC-8",
+  "from": "ipc"
+ },
+ "symbol": "TJA1051T/3/1J",
+ "pins": [
+  {
+   "number": "1",
+   "name": "TXD",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "3",
+   "name": "VCC",
+   "type": "power"
+  },
+  {
+   "number": "4",
+   "name": "RXD",
+   "type": "output"
+  },
+  {
+   "number": "5",
+   "name": "VIO",
+   "type": "power"
+  },
+  {
+   "number": "6",
+   "name": "CANL",
+   "type": "io"
+  },
+  {
+   "number": "7",
+   "name": "CANH",
+   "type": "io"
+  },
+  {
+   "number": "8",
+   "name": "S",
+   "type": "input"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.nxp.com/docs/en/data-sheet/TJA1051.pdf",
+  "title": "NXP, TJA1051, 28 November 2017",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "format": 1,
+ "mpn": "A4988SETTR-T",
+ "maker": "Allegro MicroSystems",
+ "device": "A4988",
+ "description": "Stepper motor driver, to 1/16 step, 2 A, supply 8 to 35 V",
+ "package": {
+  "name": "QFN-28 (ET)",
+  "pins": 29,
+  "footprint": "QFN-28 5x5 EP3.15",
+  "from": "datasheet"
+ },
+ "symbol": "A4988SETTR-T",
+ "pins": [
+  {
+   "number": "1",
+   "name": "OUT2B",
+   "type": "output"
+  },
+  {
+   "number": "2",
+   "name": "ENABLE",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "CP1",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "CP2",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "VCP",
+   "type": "passive"
+  },
+  {
+   "number": "7",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "8",
+   "name": "VREG",
+   "type": "passive"
+  },
+  {
+   "number": "9",
+   "name": "MS1",
+   "type": "input"
+  },
+  {
+   "number": "10",
+   "name": "MS2",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "MS3",
+   "type": "input"
+  },
+  {
+   "number": "12",
+   "name": "RESET",
+   "type": "input"
+  },
+  {
+   "number": "13",
+   "name": "ROSC",
+   "type": "passive"
+  },
+  {
+   "number": "14",
+   "name": "SLEEP",
+   "type": "input"
+  },
+  {
+   "number": "15",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "16",
+   "name": "STEP",
+   "type": "input"
+  },
+  {
+   "number": "17",
+   "name": "REF",
+   "type": "input"
+  },
+  {
+   "number": "18",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "19",
+   "name": "DIR",
+   "type": "input"
+  },
+  {
+   "number": "20",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "21",
+   "name": "OUT1B",
+   "type": "output"
+  },
+  {
+   "number": "22",
+   "name": "VBB1",
+   "type": "power"
+  },
+  {
+   "number": "23",
+   "name": "SENSE1",
+   "type": "passive"
+  },
+  {
+   "number": "24",
+   "name": "OUT1A",
+   "type": "output"
+  },
+  {
+   "number": "25",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "26",
+   "name": "OUT2A",
+   "type": "output"
+  },
+  {
+   "number": "27",
+   "name": "SENSE2",
+   "type": "passive"
+  },
+  {
+   "number": "28",
+   "name": "VBB2",
+   "type": "power"
+  },
+  {
+   "number": "29",
+   "name": "PAD",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.allegromicro.com/-/media/files/datasheets/a4988-datasheet.pdf",
+  "title": "Allegro MicroSystems, A4988, 4988-DS",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

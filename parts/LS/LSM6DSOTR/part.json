@@ -1,0 +1,99 @@
+{
+ "format": 1,
+ "mpn": "LSM6DSOTR",
+ "maker": "STMicroelectronics",
+ "device": "LSM6DSO",
+ "description": "Accelerometer and gyroscope, three axes each, 16 g, 2000 degrees per second, I2C, SPI, I3C",
+ "package": {
+  "name": "LGA-14L",
+  "pins": 14,
+  "footprint": "LGA-14 3x2.5",
+  "from": "datasheet"
+ },
+ "symbol": "LSM6DSOTR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "SDO/SA0",
+   "type": "io"
+  },
+  {
+   "number": "2",
+   "name": "SDx",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "SCx",
+   "type": "io"
+  },
+  {
+   "number": "4",
+   "name": "INT1",
+   "type": "output"
+  },
+  {
+   "number": "5",
+   "name": "VDDIO",
+   "type": "power"
+  },
+  {
+   "number": "6",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "7",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "8",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "9",
+   "name": "INT2",
+   "type": "output"
+  },
+  {
+   "number": "10",
+   "name": "OCS_Aux",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "SDO_Aux",
+   "type": "output"
+  },
+  {
+   "number": "12",
+   "name": "CS",
+   "type": "input"
+  },
+  {
+   "number": "13",
+   "name": "SCL",
+   "type": "input"
+  },
+  {
+   "number": "14",
+   "name": "SDA",
+   "type": "io"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.st.com/resource/en/datasheet/lsm6dso.pdf",
+  "title": "ST, LSM6DSO, DS12140 Rev 2",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

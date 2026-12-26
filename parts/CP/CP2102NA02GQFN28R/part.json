@@ -1,0 +1,174 @@
+{
+ "format": 1,
+ "mpn": "CP2102N-A02-GQFN28R",
+ "maker": "Silicon Labs",
+ "device": "CP2102N",
+ "description": "USB to serial converter, 3 Mbaud, no crystal, supply 3 to 3.6 V or from USB",
+ "package": {
+  "name": "QFN28",
+  "pins": 29,
+  "footprint": "QFN-28 5x5 EP3.35",
+  "from": "datasheet"
+ },
+ "symbol": "CP2102N-A02-GQFN28R",
+ "pins": [
+  {
+   "number": "1",
+   "name": "DCD",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "RI/CLK",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "4",
+   "name": "D+",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "D-",
+   "type": "io"
+  },
+  {
+   "number": "6",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "7",
+   "name": "VREGIN",
+   "type": "power"
+  },
+  {
+   "number": "8",
+   "name": "VBUS",
+   "type": "input"
+  },
+  {
+   "number": "9",
+   "name": "RSTb",
+   "type": "io"
+  },
+  {
+   "number": "10",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "11",
+   "name": "SUSPENDb",
+   "type": "output"
+  },
+  {
+   "number": "12",
+   "name": "SUSPEND",
+   "type": "output"
+  },
+  {
+   "number": "13",
+   "name": "CHREN",
+   "type": "output"
+  },
+  {
+   "number": "14",
+   "name": "CHR1",
+   "type": "output"
+  },
+  {
+   "number": "15",
+   "name": "CHR0",
+   "type": "output"
+  },
+  {
+   "number": "16",
+   "name": "GPIO.3/WAKEUP",
+   "type": "io"
+  },
+  {
+   "number": "17",
+   "name": "GPIO.2/RS485",
+   "type": "io"
+  },
+  {
+   "number": "18",
+   "name": "GPIO.1/RXT",
+   "type": "io"
+  },
+  {
+   "number": "19",
+   "name": "GPIO.0/TXT",
+   "type": "io"
+  },
+  {
+   "number": "20",
+   "name": "GPIO.6",
+   "type": "io"
+  },
+  {
+   "number": "21",
+   "name": "GPIO.5",
+   "type": "io"
+  },
+  {
+   "number": "22",
+   "name": "GPIO.4",
+   "type": "io"
+  },
+  {
+   "number": "23",
+   "name": "CTS",
+   "type": "input"
+  },
+  {
+   "number": "24",
+   "name": "RTS",
+   "type": "output"
+  },
+  {
+   "number": "25",
+   "name": "RXD",
+   "type": "input"
+  },
+  {
+   "number": "26",
+   "name": "TXD",
+   "type": "output"
+  },
+  {
+   "number": "27",
+   "name": "DSR",
+   "type": "input"
+  },
+  {
+   "number": "28",
+   "name": "DTR",
+   "type": "output"
+  },
+  {
+   "number": "29",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.silabs.com/documents/public/data-sheets/cp2102n-datasheet.pdf",
+  "title": "Silicon Labs, CP2102N, Rev. 1.5",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

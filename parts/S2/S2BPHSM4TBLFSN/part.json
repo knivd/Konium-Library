@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "S2B-PH-SM4-TB(LF)(SN)",
+ "maker": "JST",
+ "device": "S2B-PH-SM4-TB",
+ "description": "JST PH header, two contacts, 2 mm pitch, side entry, on the surface",
+ "package": {
+  "name": "JST PH, 2 contacts",
+  "pins": 3,
+  "footprint": "JST PH 2 side",
+  "from": "datasheet"
+ },
+ "symbol": "S2B-PH-SM4-TB(LF)(SN)",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "passive"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "passive"
+  },
+  {
+   "number": "MP",
+   "name": "MP",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf",
+  "title": "JST, PH connector",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

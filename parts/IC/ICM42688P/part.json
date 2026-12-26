@@ -1,0 +1,99 @@
+{
+ "format": 1,
+ "mpn": "ICM-42688-P",
+ "maker": "TDK InvenSense",
+ "device": "ICM-42688-P",
+ "description": "Accelerometer and gyroscope, three axes each, low noise, 16 g, 2000 degrees per second, I2C, SPI, I3C",
+ "package": {
+  "name": "LGA-14",
+  "pins": 14,
+  "footprint": "LGA-14 3x2.5",
+  "from": "datasheet"
+ },
+ "symbol": "ICM-42688-P",
+ "pins": [
+  {
+   "number": "1",
+   "name": "AP_SDO/AP_AD0",
+   "type": "io"
+  },
+  {
+   "number": "2",
+   "name": "RESV",
+   "type": "nc"
+  },
+  {
+   "number": "3",
+   "name": "RESV",
+   "type": "nc"
+  },
+  {
+   "number": "4",
+   "name": "INT1/INT",
+   "type": "output"
+  },
+  {
+   "number": "5",
+   "name": "VDDIO",
+   "type": "power"
+  },
+  {
+   "number": "6",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "7",
+   "name": "RESV",
+   "type": "ground"
+  },
+  {
+   "number": "8",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "9",
+   "name": "INT2/FSYNC/CLKIN",
+   "type": "io"
+  },
+  {
+   "number": "10",
+   "name": "RESV",
+   "type": "nc"
+  },
+  {
+   "number": "11",
+   "name": "RESV",
+   "type": "nc"
+  },
+  {
+   "number": "12",
+   "name": "AP_CS",
+   "type": "input"
+  },
+  {
+   "number": "13",
+   "name": "AP_SCL/AP_SCLK",
+   "type": "input"
+  },
+  {
+   "number": "14",
+   "name": "AP_SDA/AP_SDIO/AP_SDI",
+   "type": "io"
+  }
+ ],
+ "datasheet": {
+  "url": "https://invensense.tdk.com/products/motion-tracking/6-axis/icm-42688-p/",
+  "title": "TDK InvenSense, ICM-42688-P, DS-000347, Rev. 1.2",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}

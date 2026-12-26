@@ -1,0 +1,74 @@
+{
+ "format": 1,
+ "mpn": "DRV8871DDAR",
+ "maker": "Texas Instruments",
+ "device": "DRV8871",
+ "description": "Motor driver, one H bridge, 3.6 A peak, supply 6.5 to 45 V, current limit by a resistor",
+ "package": {
+  "name": "SO PowerPAD-8 (DDA)",
+  "pins": 9,
+  "footprint": "HSOIC-8",
+  "from": "datasheet"
+ },
+ "symbol": "DRV8871DDAR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "2",
+   "name": "IN2",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "IN1",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "ILIM",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "VM",
+   "type": "power"
+  },
+  {
+   "number": "6",
+   "name": "OUT1",
+   "type": "output"
+  },
+  {
+   "number": "7",
+   "name": "PGND",
+   "type": "ground"
+  },
+  {
+   "number": "8",
+   "name": "OUT2",
+   "type": "output"
+  },
+  {
+   "number": "9",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/drv8871.pdf",
+  "title": "TI, DRV8871, SLVSCY9B, July 2016",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T13:46:35.146Z",
+  "app": "26.272",
+  "by": "Konium Designer"
+ }
+}
