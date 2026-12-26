@@ -1,0 +1,529 @@
+{
+ "format": 1,
+ "mpn": "STM32F407VGT6",
+ "maker": "STMicroelectronics",
+ "device": "STM32F407VG",
+ "description": "Microcontroller, Cortex-M4 with FPU, 168 MHz, 1 MB flash, 192 KB RAM, Ethernet, USB, CAN",
+ "package": {
+  "name": "LQFP100",
+  "pins": 100,
+  "footprint": "LQFP-100",
+  "from": "ipc"
+ },
+ "symbol": "STM32F407VGT6",
+ "pins": [
+  {
+   "number": "1",
+   "name": "PE2",
+   "type": "io"
+  },
+  {
+   "number": "2",
+   "name": "PE3",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "PE4",
+   "type": "io"
+  },
+  {
+   "number": "4",
+   "name": "PE5",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "PE6",
+   "type": "io"
+  },
+  {
+   "number": "6",
+   "name": "VBAT",
+   "type": "power"
+  },
+  {
+   "number": "7",
+   "name": "PC13",
+   "type": "io"
+  },
+  {
+   "number": "8",
+   "name": "PC14-OSC32_IN",
+   "type": "io"
+  },
+  {
+   "number": "9",
+   "name": "PC15-OSC32_OUT",
+   "type": "io"
+  },
+  {
+   "number": "10",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "11",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "12",
+   "name": "PH0-OSC_IN",
+   "type": "io"
+  },
+  {
+   "number": "13",
+   "name": "PH1-OSC_OUT",
+   "type": "io"
+  },
+  {
+   "number": "14",
+   "name": "NRST",
+   "type": "io"
+  },
+  {
+   "number": "15",
+   "name": "PC0",
+   "type": "io"
+  },
+  {
+   "number": "16",
+   "name": "PC1",
+   "type": "io"
+  },
+  {
+   "number": "17",
+   "name": "PC2",
+   "type": "io"
+  },
+  {
+   "number": "18",
+   "name": "PC3",
+   "type": "io"
+  },
+  {
+   "number": "19",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "20",
+   "name": "VSSA",
+   "type": "ground"
+  },
+  {
+   "number": "21",
+   "name": "VREF+",
+   "type": "power"
+  },
+  {
+   "number": "22",
+   "name": "VDDA",
+   "type": "power"
+  },
+  {
+   "number": "23",
+   "name": "PA0-WKUP",
+   "type": "io"
+  },
+  {
+   "number": "24",
+   "name": "PA1",
+   "type": "io"
+  },
+  {
+   "number": "25",
+   "name": "PA2",
+   "type": "io"
+  },
+  {
+   "number": "26",
+   "name": "PA3",
+   "type": "io"
+  },
+  {
+   "number": "27",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "28",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "29",
+   "name": "PA4",
+   "type": "io"
+  },
+  {
+   "number": "30",
+   "name": "PA5",
+   "type": "io"
+  },
+  {
+   "number": "31",
+   "name": "PA6",
+   "type": "io"
+  },
+  {
+   "number": "32",
+   "name": "PA7",
+   "type": "io"
+  },
+  {
+   "number": "33",
+   "name": "PC4",
+   "type": "io"
+  },
+  {
+   "number": "34",
+   "name": "PC5",
+   "type": "io"
+  },
+  {
+   "number": "35",
+   "name": "PB0",
+   "type": "io"
+  },
+  {
+   "number": "36",
+   "name": "PB1",
+   "type": "io"
+  },
+  {
+   "number": "37",
+   "name": "PB2-BOOT1",
+   "type": "io"
+  },
+  {
+   "number": "38",
+   "name": "PE7",
+   "type": "io"
+  },
+  {
+   "number": "39",
+   "name": "PE8",
+   "type": "io"
+  },
+  {
+   "number": "40",
+   "name": "PE9",
+   "type": "io"
+  },
+  {
+   "number": "41",
+   "name": "PE10",
+   "type": "io"
+  },
+  {
+   "number": "42",
+   "name": "PE11",
+   "type": "io"
+  },
+  {
+   "number": "43",
+   "name": "PE12",
+   "type": "io"
+  },
+  {
+   "number": "44",
+   "name": "PE13",
+   "type": "io"
+  },
+  {
+   "number": "45",
+   "name": "PE14",
+   "type": "io"
+  },
+  {
+   "number": "46",
+   "name": "PE15",
+   "type": "io"
+  },
+  {
+   "number": "47",
+   "name": "PB10",
+   "type": "io"
+  },
+  {
+   "number": "48",
+   "name": "PB11",
+   "type": "io"
+  },
+  {
+   "number": "49",
+   "name": "VCAP_1",
+   "type": "passive"
+  },
+  {
+   "number": "50",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "51",
+   "name": "PB12",
+   "type": "io"
+  },
+  {
+   "number": "52",
+   "name": "PB13",
+   "type": "io"
+  },
+  {
+   "number": "53",
+   "name": "PB14",
+   "type": "io"
+  },
+  {
+   "number": "54",
+   "name": "PB15",
+   "type": "io"
+  },
+  {
+   "number": "55",
+   "name": "PD8",
+   "type": "io"
+  },
+  {
+   "number": "56",
+   "name": "PD9",
+   "type": "io"
+  },
+  {
+   "number": "57",
+   "name": "PD10",
+   "type": "io"
+  },
+  {
+   "number": "58",
+   "name": "PD11",
+   "type": "io"
+  },
+  {
+   "number": "59",
+   "name": "PD12",
+   "type": "io"
+  },
+  {
+   "number": "60",
+   "name": "PD13",
+   "type": "io"
+  },
+  {
+   "number": "61",
+   "name": "PD14",
+   "type": "io"
+  },
+  {
+   "number": "62",
+   "name": "PD15",
+   "type": "io"
+  },
+  {
+   "number": "63",
+   "name": "PC6",
+   "type": "io"
+  },
+  {
+   "number": "64",
+   "name": "PC7",
+   "type": "io"
+  },
+  {
+   "number": "65",
+   "name": "PC8",
+   "type": "io"
+  },
+  {
+   "number": "66",
+   "name": "PC9",
+   "type": "io"
+  },
+  {
+   "number": "67",
+   "name": "PA8",
+   "type": "io"
+  },
+  {
+   "number": "68",
+   "name": "PA9",
+   "type": "io"
+  },
+  {
+   "number": "69",
+   "name": "PA10",
+   "type": "io"
+  },
+  {
+   "number": "70",
+   "name": "PA11",
+   "type": "io"
+  },
+  {
+   "number": "71",
+   "name": "PA12",
+   "type": "io"
+  },
+  {
+   "number": "72",
+   "name": "PA13",
+   "type": "io"
+  },
+  {
+   "number": "73",
+   "name": "VCAP_2",
+   "type": "passive"
+  },
+  {
+   "number": "74",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "75",
+   "name": "VDD",
+   "type": "power"
+  },
+  {
+   "number": "76",
+   "name": "PA14",
+   "type": "io"
+  },
+  {
+   "number": "77",
+   "name": "PA15",
+   "type": "io"
+  },
+  {
+   "number": "78",
+   "name": "PC10",
+   "type": "io"
+  },
+  {
+   "number": "79",
+   "name": "PC11",
+   "type": "io"
+  },
+  {
+   "number": "80",
+   "name": "PC12",
+   "type": "io"
+  },
+  {
+   "number": "81",
+   "name": "PD0",
+   "type": "io"
+  },
+  {
+   "number": "82",
+   "name": "PD1",
+   "type": "io"
+  },
+  {
+   "number": "83",
+   "name": "PD2",
+   "type": "io"
+  },
+  {
+   "number": "84",
+   "name": "PD3",
+   "type": "io"
+  },
+  {
+   "number": "85",
+   "name": "PD4",
+   "type": "io"
+  },
+  {
+   "number": "86",
+   "name": "PD5",
+   "type": "io"
+  },
+  {
+   "number": "87",
+   "name": "PD6",
+   "type": "io"
+  },
+  {
+   "number": "88",
+   "name": "PD7",
+   "type": "io"
+  },
+  {
+   "number": "89",
+   "name": "PB3",
+   "type": "io"
+  },
+  {
+   "number": "90",
+   "name": "PB4",
+   "type": "io"
+  },
+  {
+   "number": "91",
+   "name": "PB5",
+   "type": "io"
+  },
+  {
+   "number": "92",
+   "name": "PB6",
+   "type": "io"
+  },
+  {
+   "number": "93",
+   "name": "PB7",
+   "type": "io"
+  },
+  {
+   "number": "94",
+   "name": "BOOT0",
+   "type": "input"
+  },
+  {
+   "number": "95",
+   "name": "PB8",
+   "type": "io"
+  },
+  {
+   "number": "96",
+   "name": "PB9",
+   "type": "io"
+  },
+  {
+   "number": "97",
+   "name": "PE0",
+   "type": "io"
+  },
+  {
+   "number": "98",
+   "name": "PE1",
+   "type": "io"
+  },
+  {
+   "number": "99",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "100",
+   "name": "VDD",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.st.com/resource/en/datasheet/dm00037051.pdf",
+  "title": "ST, STM32F405xx, STM32F407xx, DS8626 Rev 12, March 2026",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

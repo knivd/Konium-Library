@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "REF3033AIDBZR",
+ "maker": "Texas Instruments",
+ "device": "REF3033",
+ "description": "Voltage reference, 3.3 V, 0.2 %, 75 ppm per degree, 25 mA",
+ "package": {
+  "name": "SOT-23-3 (DBZ)",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "REF3033AIDBZR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "IN",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "OUT",
+   "type": "output"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "ground"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/ref30.pdf",
+  "title": "TI, REF30E and REF30, SBVS032K, December 2025",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

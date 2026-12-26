@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "mpn": "TPS54202DDCR",
+ "maker": "Texas Instruments",
+ "device": "TPS54202",
+ "description": "Synchronous step-down converter, 2 A, input 4.5 to 28 V",
+ "package": {
+  "name": "SOT-23-6 thin (DDC)",
+  "pins": 6,
+  "footprint": "SOT-26",
+  "from": "ipc"
+ },
+ "symbol": "TPS54202DDCR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "2",
+   "name": "SW",
+   "type": "output"
+  },
+  {
+   "number": "3",
+   "name": "VIN",
+   "type": "power"
+  },
+  {
+   "number": "4",
+   "name": "FB",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "EN",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "BOOT",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/tps54202.pdf",
+  "title": "TI, TPS54202, SLVSD26C, February 2026",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

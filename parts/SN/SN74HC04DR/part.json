@@ -1,0 +1,99 @@
+{
+ "format": 1,
+ "mpn": "SN74HC04DR",
+ "maker": "Texas Instruments",
+ "device": "SN74HC04",
+ "description": "Six inverters, supply 2 to 6 V",
+ "package": {
+  "name": "SOIC-14 (D)",
+  "pins": 14,
+  "footprint": "SOIC-14",
+  "from": "ipc"
+ },
+ "symbol": "SN74HC04DR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1A",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "1Y",
+   "type": "output"
+  },
+  {
+   "number": "3",
+   "name": "2A",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "2Y",
+   "type": "output"
+  },
+  {
+   "number": "5",
+   "name": "3A",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "3Y",
+   "type": "output"
+  },
+  {
+   "number": "7",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "8",
+   "name": "4Y",
+   "type": "output"
+  },
+  {
+   "number": "9",
+   "name": "4A",
+   "type": "input"
+  },
+  {
+   "number": "10",
+   "name": "5Y",
+   "type": "output"
+  },
+  {
+   "number": "11",
+   "name": "5A",
+   "type": "input"
+  },
+  {
+   "number": "12",
+   "name": "6Y",
+   "type": "output"
+  },
+  {
+   "number": "13",
+   "name": "6A",
+   "type": "input"
+  },
+  {
+   "number": "14",
+   "name": "VCC",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/sn74hc04.pdf",
+  "title": "TI, SNx4HC04, SCLS078H, April 2021",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

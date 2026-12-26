@@ -1,0 +1,269 @@
+{
+ "format": 1,
+ "mpn": "STM32G071CBT6",
+ "maker": "STMicroelectronics",
+ "device": "STM32G071CB",
+ "description": "Microcontroller, Cortex-M0+, 64 MHz, 128 KB flash, 36 KB RAM, USB Type-C power delivery",
+ "package": {
+  "name": "LQFP48",
+  "pins": 48,
+  "footprint": "LQFP-48",
+  "from": "ipc"
+ },
+ "symbol": "STM32G071CBT6",
+ "pins": [
+  {
+   "number": "1",
+   "name": "PC13",
+   "type": "io"
+  },
+  {
+   "number": "2",
+   "name": "PC14-OSC32_IN",
+   "type": "io"
+  },
+  {
+   "number": "3",
+   "name": "PC15-OSC32_OUT",
+   "type": "io"
+  },
+  {
+   "number": "4",
+   "name": "VBAT",
+   "type": "power"
+  },
+  {
+   "number": "5",
+   "name": "VREF+",
+   "type": "power"
+  },
+  {
+   "number": "6",
+   "name": "VDD/VDDA",
+   "type": "power"
+  },
+  {
+   "number": "7",
+   "name": "VSS/VSSA",
+   "type": "ground"
+  },
+  {
+   "number": "8",
+   "name": "PF0-OSC_IN",
+   "type": "io"
+  },
+  {
+   "number": "9",
+   "name": "PF1-OSC_OUT",
+   "type": "io"
+  },
+  {
+   "number": "10",
+   "name": "PF2-NRST",
+   "type": "io"
+  },
+  {
+   "number": "11",
+   "name": "PA0",
+   "type": "io"
+  },
+  {
+   "number": "12",
+   "name": "PA1",
+   "type": "io"
+  },
+  {
+   "number": "13",
+   "name": "PA2",
+   "type": "io"
+  },
+  {
+   "number": "14",
+   "name": "PA3",
+   "type": "io"
+  },
+  {
+   "number": "15",
+   "name": "PA4",
+   "type": "io"
+  },
+  {
+   "number": "16",
+   "name": "PA5",
+   "type": "io"
+  },
+  {
+   "number": "17",
+   "name": "PA6",
+   "type": "io"
+  },
+  {
+   "number": "18",
+   "name": "PA7",
+   "type": "io"
+  },
+  {
+   "number": "19",
+   "name": "PB0",
+   "type": "io"
+  },
+  {
+   "number": "20",
+   "name": "PB1",
+   "type": "io"
+  },
+  {
+   "number": "21",
+   "name": "PB2",
+   "type": "io"
+  },
+  {
+   "number": "22",
+   "name": "PB10",
+   "type": "io"
+  },
+  {
+   "number": "23",
+   "name": "PB11",
+   "type": "io"
+  },
+  {
+   "number": "24",
+   "name": "PB12",
+   "type": "io"
+  },
+  {
+   "number": "25",
+   "name": "PB13",
+   "type": "io"
+  },
+  {
+   "number": "26",
+   "name": "PB14",
+   "type": "io"
+  },
+  {
+   "number": "27",
+   "name": "PB15",
+   "type": "io"
+  },
+  {
+   "number": "28",
+   "name": "PA8",
+   "type": "io"
+  },
+  {
+   "number": "29",
+   "name": "PA9",
+   "type": "io"
+  },
+  {
+   "number": "30",
+   "name": "PC6",
+   "type": "io"
+  },
+  {
+   "number": "31",
+   "name": "PC7",
+   "type": "io"
+  },
+  {
+   "number": "32",
+   "name": "PA10",
+   "type": "io"
+  },
+  {
+   "number": "33",
+   "name": "PA11[PA9]",
+   "type": "io"
+  },
+  {
+   "number": "34",
+   "name": "PA12[PA10]",
+   "type": "io"
+  },
+  {
+   "number": "35",
+   "name": "PA13",
+   "type": "io"
+  },
+  {
+   "number": "36",
+   "name": "PA14-BOOT0",
+   "type": "io"
+  },
+  {
+   "number": "37",
+   "name": "PA15",
+   "type": "io"
+  },
+  {
+   "number": "38",
+   "name": "PD0",
+   "type": "io"
+  },
+  {
+   "number": "39",
+   "name": "PD1",
+   "type": "io"
+  },
+  {
+   "number": "40",
+   "name": "PD2",
+   "type": "io"
+  },
+  {
+   "number": "41",
+   "name": "PD3",
+   "type": "io"
+  },
+  {
+   "number": "42",
+   "name": "PB3",
+   "type": "io"
+  },
+  {
+   "number": "43",
+   "name": "PB4",
+   "type": "io"
+  },
+  {
+   "number": "44",
+   "name": "PB5",
+   "type": "io"
+  },
+  {
+   "number": "45",
+   "name": "PB6",
+   "type": "io"
+  },
+  {
+   "number": "46",
+   "name": "PB7",
+   "type": "io"
+  },
+  {
+   "number": "47",
+   "name": "PB8",
+   "type": "io"
+  },
+  {
+   "number": "48",
+   "name": "PB9",
+   "type": "io"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.st.com/resource/en/datasheet/stm32g071cb.pdf",
+  "title": "ST, STM32G071x8/xB, DS12232 Rev 5, June 2025",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

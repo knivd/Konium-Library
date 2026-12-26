@@ -1,0 +1,109 @@
+{
+ "format": 1,
+ "mpn": "ADS1220IPWR",
+ "maker": "Texas Instruments",
+ "device": "ADS1220",
+ "description": "Analogue-to-digital converter, 24 bits, 4 channels, SPI, amplifier and reference, supply 2.3 to 5.5 V",
+ "package": {
+  "name": "TSSOP-16 (PW)",
+  "pins": 16,
+  "footprint": "TSSOP-16",
+  "from": "ipc"
+ },
+ "symbol": "ADS1220IPWR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "SCLK",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "CS",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "CLK",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "DGND",
+   "type": "ground"
+  },
+  {
+   "number": "5",
+   "name": "AVSS",
+   "type": "ground"
+  },
+  {
+   "number": "6",
+   "name": "AIN3/REFN1",
+   "type": "input"
+  },
+  {
+   "number": "7",
+   "name": "AIN2",
+   "type": "input"
+  },
+  {
+   "number": "8",
+   "name": "REFN0",
+   "type": "input"
+  },
+  {
+   "number": "9",
+   "name": "REFP0",
+   "type": "input"
+  },
+  {
+   "number": "10",
+   "name": "AIN1",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "AIN0/REFP1",
+   "type": "input"
+  },
+  {
+   "number": "12",
+   "name": "AVDD",
+   "type": "power"
+  },
+  {
+   "number": "13",
+   "name": "DVDD",
+   "type": "power"
+  },
+  {
+   "number": "14",
+   "name": "DRDY",
+   "type": "output"
+  },
+  {
+   "number": "15",
+   "name": "DOUT/DRDY",
+   "type": "hiz"
+  },
+  {
+   "number": "16",
+   "name": "DIN",
+   "type": "input"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/ads1220.pdf",
+  "title": "TI, ADS1220, SBAS501D, May 2026",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

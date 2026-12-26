@@ -1,0 +1,69 @@
+{
+ "format": 1,
+ "mpn": "TL072CDR",
+ "maker": "Texas Instruments",
+ "device": "TL072C",
+ "description": "Dual JFET-input operational amplifier, supply 4.5 to 40 V in all",
+ "package": {
+  "name": "SOIC-8 (D)",
+  "pins": 8,
+  "footprint": "SOIC-8",
+  "from": "ipc"
+ },
+ "symbol": "TL072CDR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1OUT",
+   "type": "output"
+  },
+  {
+   "number": "2",
+   "name": "1IN-",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "1IN+",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "VCC-",
+   "type": "power"
+  },
+  {
+   "number": "5",
+   "name": "2IN+",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "2IN-",
+   "type": "input"
+  },
+  {
+   "number": "7",
+   "name": "2OUT",
+   "type": "output"
+  },
+  {
+   "number": "8",
+   "name": "VCC+",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/tl074.pdf",
+  "title": "TI, TL07xx, SLOS080W, July 2025",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

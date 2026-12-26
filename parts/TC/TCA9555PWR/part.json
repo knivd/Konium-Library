@@ -1,0 +1,149 @@
+{
+ "format": 1,
+ "mpn": "TCA9555PWR",
+ "maker": "Texas Instruments",
+ "device": "TCA9555",
+ "description": "I/O expander, 16 bits, I2C, interrupt, supply 1.65 to 5.5 V",
+ "package": {
+  "name": "TSSOP-24 (PW)",
+  "pins": 24,
+  "footprint": "TSSOP-24",
+  "from": "ipc"
+ },
+ "symbol": "TCA9555PWR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "INT",
+   "type": "oc"
+  },
+  {
+   "number": "2",
+   "name": "A1",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "A2",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "P00",
+   "type": "io"
+  },
+  {
+   "number": "5",
+   "name": "P01",
+   "type": "io"
+  },
+  {
+   "number": "6",
+   "name": "P02",
+   "type": "io"
+  },
+  {
+   "number": "7",
+   "name": "P03",
+   "type": "io"
+  },
+  {
+   "number": "8",
+   "name": "P04",
+   "type": "io"
+  },
+  {
+   "number": "9",
+   "name": "P05",
+   "type": "io"
+  },
+  {
+   "number": "10",
+   "name": "P06",
+   "type": "io"
+  },
+  {
+   "number": "11",
+   "name": "P07",
+   "type": "io"
+  },
+  {
+   "number": "12",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "13",
+   "name": "P10",
+   "type": "io"
+  },
+  {
+   "number": "14",
+   "name": "P11",
+   "type": "io"
+  },
+  {
+   "number": "15",
+   "name": "P12",
+   "type": "io"
+  },
+  {
+   "number": "16",
+   "name": "P13",
+   "type": "io"
+  },
+  {
+   "number": "17",
+   "name": "P14",
+   "type": "io"
+  },
+  {
+   "number": "18",
+   "name": "P15",
+   "type": "io"
+  },
+  {
+   "number": "19",
+   "name": "P16",
+   "type": "io"
+  },
+  {
+   "number": "20",
+   "name": "P17",
+   "type": "io"
+  },
+  {
+   "number": "21",
+   "name": "A0",
+   "type": "input"
+  },
+  {
+   "number": "22",
+   "name": "SCL",
+   "type": "input"
+  },
+  {
+   "number": "23",
+   "name": "SDA",
+   "type": "io"
+  },
+  {
+   "number": "24",
+   "name": "VCC",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/tca9555.pdf",
+  "title": "TI, TCA9555, SCPS200E, April 2019",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "mpn": "LM66100DCKR",
+ "maker": "Texas Instruments",
+ "device": "LM66100",
+ "description": "Ideal diode, 1.5 A, 79 mOhm, input 1.5 to 5.5 V, reverse polarity protection",
+ "package": {
+  "name": "SC-70-6 (DCK)",
+  "pins": 6,
+  "footprint": "SC-70-6",
+  "from": "ipc"
+ },
+ "symbol": "LM66100DCKR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "VIN",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "3",
+   "name": "CE",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "NC",
+   "type": "nc"
+  },
+  {
+   "number": "5",
+   "name": "ST",
+   "type": "oc"
+  },
+  {
+   "number": "6",
+   "name": "VOUT",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/lm66100.pdf",
+  "title": "TI, LM66100, SLVSEZ8A, June 2019",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

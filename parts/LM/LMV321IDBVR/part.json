@@ -1,0 +1,54 @@
+{
+ "format": 1,
+ "mpn": "LMV321IDBVR",
+ "maker": "Texas Instruments",
+ "device": "LMV321",
+ "description": "Operational amplifier, rail-to-rail output, 1 MHz, supply 2.7 to 5.5 V",
+ "package": {
+  "name": "SOT-23-5 (DBV)",
+  "pins": 5,
+  "footprint": "SOT-25",
+  "from": "ipc"
+ },
+ "symbol": "LMV321IDBVR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1IN+",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "power"
+  },
+  {
+   "number": "3",
+   "name": "1IN-",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "OUT",
+   "type": "output"
+  },
+  {
+   "number": "5",
+   "name": "VCC+",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/lmv321.pdf",
+  "title": "TI, LMV3xx, SLOS263Y, August 2023",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "format": 1,
+ "mpn": "TL074CDR",
+ "maker": "Texas Instruments",
+ "device": "TL074C",
+ "description": "Quad JFET-input operational amplifier, supply 4.5 to 40 V in all",
+ "package": {
+  "name": "SOIC-14 (D)",
+  "pins": 14,
+  "footprint": "SOIC-14",
+  "from": "ipc"
+ },
+ "symbol": "TL074CDR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "1OUT",
+   "type": "output"
+  },
+  {
+   "number": "2",
+   "name": "1IN-",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "1IN+",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "VCC+",
+   "type": "power"
+  },
+  {
+   "number": "5",
+   "name": "2IN+",
+   "type": "input"
+  },
+  {
+   "number": "6",
+   "name": "2IN-",
+   "type": "input"
+  },
+  {
+   "number": "7",
+   "name": "2OUT",
+   "type": "output"
+  },
+  {
+   "number": "8",
+   "name": "3OUT",
+   "type": "output"
+  },
+  {
+   "number": "9",
+   "name": "3IN-",
+   "type": "input"
+  },
+  {
+   "number": "10",
+   "name": "3IN+",
+   "type": "input"
+  },
+  {
+   "number": "11",
+   "name": "VCC-",
+   "type": "power"
+  },
+  {
+   "number": "12",
+   "name": "4IN+",
+   "type": "input"
+  },
+  {
+   "number": "13",
+   "name": "4IN-",
+   "type": "input"
+  },
+  {
+   "number": "14",
+   "name": "4OUT",
+   "type": "output"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/tl074.pdf",
+  "title": "TI, TL07xx, SLOS080W, July 2025",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

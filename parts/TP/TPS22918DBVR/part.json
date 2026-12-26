@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "mpn": "TPS22918DBVR",
+ "maker": "Texas Instruments",
+ "device": "TPS22918",
+ "description": "Load switch, 2 A, 52 mOhm, input 1 to 5.5 V, adjustable rise time and output discharge",
+ "package": {
+  "name": "SOT-23-6 (DBV)",
+  "pins": 6,
+  "footprint": "SOT-26",
+  "from": "ipc"
+ },
+ "symbol": "TPS22918DBVR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "VIN",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "3",
+   "name": "ON",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "CT",
+   "type": "passive"
+  },
+  {
+   "number": "5",
+   "name": "QOD",
+   "type": "passive"
+  },
+  {
+   "number": "6",
+   "name": "VOUT",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/tps22918.pdf",
+  "title": "TI, TPS22918, SLVSD76C, July 2017",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

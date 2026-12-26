@@ -1,0 +1,69 @@
+{
+ "format": 1,
+ "mpn": "ISO7721DR",
+ "maker": "Texas Instruments",
+ "device": "ISO7721",
+ "description": "Digital isolator, two channels, one each way, 100 Mbit/s, supply 2.25 to 5.5 V",
+ "package": {
+  "name": "SOIC-8 (D)",
+  "pins": 8,
+  "footprint": "SOIC-8",
+  "from": "ipc"
+ },
+ "symbol": "ISO7721DR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "VCC1",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "OUTA",
+   "type": "output"
+  },
+  {
+   "number": "3",
+   "name": "INB",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "GND1",
+   "type": "ground"
+  },
+  {
+   "number": "5",
+   "name": "GND2",
+   "type": "ground"
+  },
+  {
+   "number": "6",
+   "name": "OUTB",
+   "type": "output"
+  },
+  {
+   "number": "7",
+   "name": "INA",
+   "type": "input"
+  },
+  {
+   "number": "8",
+   "name": "VCC2",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/iso7721.pdf",
+  "title": "TI, ISO772x, SLLSEP3G, May 2024",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "L78M05ABDT-TR",
+ "maker": "STMicroelectronics",
+ "device": "L78M05AB",
+ "description": "Linear regulator, 5 V, 500 mA, input to 35 V",
+ "package": {
+  "name": "DPAK (TO-252)",
+  "pins": 3,
+  "footprint": "DPAK",
+  "from": "ipc"
+ },
+ "symbol": "L78M05ABDT-TR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "IN",
+   "type": "power"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "3",
+   "name": "OUT",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.st.com/resource/en/datasheet/l78m.pdf",
+  "title": "ST, L78M, DS0425 Rev 24, September 2020",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

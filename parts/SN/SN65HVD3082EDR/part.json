@@ -1,0 +1,69 @@
+{
+ "format": 1,
+ "mpn": "SN65HVD3082EDR",
+ "maker": "Texas Instruments",
+ "device": "SN65HVD3082E",
+ "description": "RS-485 transceiver, half duplex, 200 kbit/s, 5 V",
+ "package": {
+  "name": "SOIC-8 (D)",
+  "pins": 8,
+  "footprint": "SOIC-8",
+  "from": "ipc"
+ },
+ "symbol": "SN65HVD3082EDR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "R",
+   "type": "hiz"
+  },
+  {
+   "number": "2",
+   "name": "RE",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "DE",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "D",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "GND",
+   "type": "ground"
+  },
+  {
+   "number": "6",
+   "name": "A",
+   "type": "io"
+  },
+  {
+   "number": "7",
+   "name": "B",
+   "type": "io"
+  },
+  {
+   "number": "8",
+   "name": "VCC",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+  "title": "TI, SNx5HVD308xE, SLLS562O, July 2023",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

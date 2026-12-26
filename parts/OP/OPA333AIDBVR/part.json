@@ -1,0 +1,54 @@
+{
+ "format": 1,
+ "mpn": "OPA333AIDBVR",
+ "maker": "Texas Instruments",
+ "device": "OPA333",
+ "description": "Operational amplifier, zero drift, 10 uV offset, supply 1.8 to 5.5 V",
+ "package": {
+  "name": "SOT-23-5 (DBV)",
+  "pins": 5,
+  "footprint": "SOT-25",
+  "from": "ipc"
+ },
+ "symbol": "OPA333AIDBVR",
+ "pins": [
+  {
+   "number": "1",
+   "name": "OUT",
+   "type": "output"
+  },
+  {
+   "number": "2",
+   "name": "V-",
+   "type": "power"
+  },
+  {
+   "number": "3",
+   "name": "+IN",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "-IN",
+   "type": "input"
+  },
+  {
+   "number": "5",
+   "name": "V+",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.ti.com/lit/ds/symlink/opa333.pdf",
+  "title": "TI, OPA333, OPA2333, SBOS351E, December 2015",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}

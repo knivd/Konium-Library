@@ -1,0 +1,69 @@
+{
+ "format": 1,
+ "mpn": "M24C64-RMN6TP",
+ "maker": "STMicroelectronics",
+ "device": "M24C64-R",
+ "description": "EEPROM, 64 kbit, I2C to 1 MHz, supply 1.8 to 5.5 V",
+ "package": {
+  "name": "SO8N",
+  "pins": 8,
+  "footprint": "SOIC-8",
+  "from": "ipc"
+ },
+ "symbol": "M24C64-RMN6TP",
+ "pins": [
+  {
+   "number": "1",
+   "name": "E0",
+   "type": "input"
+  },
+  {
+   "number": "2",
+   "name": "E1",
+   "type": "input"
+  },
+  {
+   "number": "3",
+   "name": "E2",
+   "type": "input"
+  },
+  {
+   "number": "4",
+   "name": "VSS",
+   "type": "ground"
+  },
+  {
+   "number": "5",
+   "name": "SDA",
+   "type": "io"
+  },
+  {
+   "number": "6",
+   "name": "SCL",
+   "type": "input"
+  },
+  {
+   "number": "7",
+   "name": "WC",
+   "type": "input"
+  },
+  {
+   "number": "8",
+   "name": "VCC",
+   "type": "power"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.st.com/resource/en/datasheet/m24c64-f.pdf",
+  "title": "ST, M24C64-W/-R/-F/-DF, DS6638 Rev 38, February 2023",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-26T08:37:20.526Z",
+  "app": "26.271",
+  "by": "Konium Designer"
+ }
+}
