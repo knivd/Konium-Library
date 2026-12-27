@@ -28,6 +28,7 @@ Common parts by their makers' numbers are here too, published by Konium Designer
 - `NUP2105LT1G`: the pins are from another maker's drawing of the same type number, whose figures agree; this maker's text names none.
 - `SM712-02HTG`: the pins follow from the conditions of the datasheet's measurements.
 - `0468001.NR`, `0468002.NR`, `0468003.NR`: the pads are by IPC-7351B for the size, not the maker's own.
+- `AO3422`: the datasheet's drawing gives no pin numbers as text; they are those of the `AO3400A`, of the same maker in the same package.
 - `X322516MLB4SI`, `X322512MSB4SI`: the load capacitance is not in the datasheet that was read.
 
 ## Add-ons

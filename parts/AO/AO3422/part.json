@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "mpn": "AO3422",
+ "maker": "Alpha & Omega Semiconductor",
+ "device": "AO3422",
+ "description": "N-channel MOSFET, 55 V, 2.1 A, 160 mOhm at 4.5 V",
+ "package": {
+  "name": "SOT23",
+  "pins": 3,
+  "footprint": "SOT-23",
+  "from": "ipc"
+ },
+ "symbol": "AO3422",
+ "pins": [
+  {
+   "number": "1",
+   "name": "G",
+   "type": "io"
+  },
+  {
+   "number": "2",
+   "name": "S",
+   "type": "passive"
+  },
+  {
+   "number": "3",
+   "name": "D",
+   "type": "passive"
+  }
+ ],
+ "datasheet": {
+  "url": "https://www.aosmd.com/res/datasheets/AO3422.pdf",
+  "title": "Alpha and Omega Semiconductor, AO3422, Rev. 2.1, March 2024",
+  "sha256": "",
+  "pages": 0,
+  "pinPages": [],
+  "packagePages": []
+ },
+ "made": {
+  "at": "2026-12-27T02:17:10.060Z",
+  "app": "26.275",
+  "by": "Konium Designer"
+ }
+}
