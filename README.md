@@ -31,6 +31,8 @@ Common parts by their makers' numbers are here too, published by Konium Designer
 - `AO3422`: the datasheet's drawing gives no pin numbers as text; they are those of the `AO3400A`, of the same maker in the same package.
 - `X322516MLB4SI`, `X322512MSB4SI`: the load capacitance is not in the datasheet that was read.
 
+On 29 December 2026 the symbols of 105 of them were drawn again about their middle, where the reference point is now (revision 2); before, a box had it at its top left corner. Their pins, names and footprints are the same. On a sheet that has the earlier symbol, bring the new one in with care: its pins stand elsewhere from the reference point.
+
 ## Add-ons
 
 Scripts, component libraries and colour themes, listed and installed in Konium Designer from Tools › Add-ons (from 26.248).
